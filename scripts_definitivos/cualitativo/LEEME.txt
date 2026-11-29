@@ -1,0 +1,5 @@
+Copias SIN MODIFICAR de los scripts cualitativos v17 (vista + armado de casos desde los manifests de inferencia).
+NO fueron probados en esta sesión (necesitan open3d/plotly/mallas reales). Son los mismos que ya usabas.
+Flujo: infer_checkpoint.py (o --do_infer) -> inference/inference_manifest.csv -> build_case_dirs_v17... -> make_paper_figure...v17.
+IMPORTANTE: las figuras de la tesis salieron del dataset del pipeline aleatorio v3 (aumentación desalineada); con el dataset
+alineado (03_build_fixed_split.py) hay que regenerarlas si se quiere coherencia total.
