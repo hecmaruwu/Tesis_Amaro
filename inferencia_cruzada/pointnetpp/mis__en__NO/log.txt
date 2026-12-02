@@ -1,0 +1,18 @@
+[model] pointnetpp (PointNetPP_Seg de pointnetpp_classic_final_v1_patch.py) | kwargs={'num_classes': 15, 'dropout': 0.5, 'sa1_npoint': 1024, 'sa1_radius': 0.1, 'sa1_nsample': 32, 'sa2_npoint': 256, 'sa2_radius': 0.2, 'sa2_nsample': 32, 'sa3_npoint': 64, 'sa3_radius': 0.4, 'sa3_nsample': 32, 'use_bn': True} | ckpt={'format': 'model', 'epoch': None} | device=cuda
+[setup] C=15 bg=0 d21=8 N=8192 out=/home/htaucare/Tesis_Amaro/inferencia_cruzada/pointnetpp/mis__en__NO
+[eval] ref_capped: X=(95, 8192, 3)
+  [ref_capped] 20 muestras válidas (4s)
+  [ref_capped] 40 muestras válidas (8s)
+  [ref_capped] 60 muestras válidas (12s)
+  [ref_capped] 80 muestras válidas (15s)
+       [estándar, acumulado] OA=0.9179 mIoU(todas, con bg)=0.6215 mIoU(dientes, conBg)=0.5995 mIoU(dientes, tesis)=0.7129 mAcc=0.7997 IoU_bg=0.9289
+       n_valid=89/95 ignoradas=[3, 20, 26, 28, 45, 93] | F1macro=0.7872 F1d21=0.8254 IoUmacro=0.7307 acc_all=0.9179 pred_bg=0.7750
+       [dientes] F1 tesis -> F1 estricta (conBg) | IoU tesis -> IoU estricta
+          d11: F1 0.8769 -> 0.7845 | IoU 0.8229 -> 0.6730
+          d21: F1 0.8254 -> 0.7331 | IoU 0.7737 -> 0.6255
+          d22: F1 0.7432 -> 0.6713 | IoU 0.6768 -> 0.5659
+
+================ RESUMEN ================
+ref_capped                   runs=1  F1macro=0.7872  F1d21=0.8254  IoUmacro=0.7307  acc_all=0.9179  F1macro(conBg)=0.7001  F1d21(conBg)=0.7331
+
+[OK] Resultados en /home/htaucare/Tesis_Amaro/inferencia_cruzada/pointnetpp/mis__en__NO  (summary.md / summary.json / per_sample_*.csv / per_class_*.csv)

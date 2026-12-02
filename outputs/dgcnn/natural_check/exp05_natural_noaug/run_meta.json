@@ -1,0 +1,46 @@
+{
+  "script_name": "train_dgcnn_classic_only_fixed_v9_patch.py",
+  "start_time": "2026-11-26T18:16:23",
+  "data_dir": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/fixed_split/8192/random_upper_only_seed42_NATURAL_noaug",
+  "out_dir": "/home/htaucare/Tesis_Amaro/outputs/dgcnn/natural_check/exp05_natural_noaug",
+  "device": "cuda",
+  "seed": 42,
+  "num_classes": 15,
+  "bg_class": 0,
+  "bg_weight": 0.03,
+  "d21_internal": 8,
+  "epochs": 120,
+  "batch_size": 8,
+  "lr": 0.0002,
+  "weight_decay": 0.0001,
+  "dropout": 0.5,
+  "grad_clip": 1.0,
+  "use_amp": false,
+  "normalize_unit_sphere": true,
+  "train_metrics_eval": false,
+  "infer_examples": 12,
+  "do_infer": false,
+  "infer_split": "test",
+  "infer_num_workers": 0,
+  "index_csv": "",
+  "neighbor_teeth": "d11:1,d22:9",
+  "neighbor_eval_split": "both",
+  "neighbor_every": 1,
+  "neighbor_parsed": [
+    [
+      "d11",
+      1
+    ],
+    [
+      "d22",
+      9
+    ]
+  ],
+  "k": 20,
+  "emb_dims": 768,
+  "knn_chunk_size": 1024,
+  "end_time": "2026-11-26T20:33:56",
+  "elapsed_sec": 8252.853404283524,
+  "best_epoch": 105,
+  "best_val_d21_f1": 0.9507212377304398
+}

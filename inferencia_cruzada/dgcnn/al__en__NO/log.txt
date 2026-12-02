@@ -1,0 +1,18 @@
+[model] dgcnn (DGCNN_Seg de train_dgcnn_classic_only_fixed_v9_patch.py) | kwargs={'num_classes': 15, 'k': 20, 'emb_dims': 768, 'dropout': 0.5, 'knn_chunk_size': 1024} | ckpt={'format': 'model_state', 'epoch': 97} | device=cuda
+[setup] C=15 bg=0 d21=8 N=8192 out=/home/htaucare/Tesis_Amaro/inferencia_cruzada/dgcnn/al__en__NO
+[eval] ref_capped: X=(95, 8192, 3)
+  [ref_capped] 20 muestras válidas (1s)
+  [ref_capped] 40 muestras válidas (2s)
+  [ref_capped] 60 muestras válidas (3s)
+  [ref_capped] 80 muestras válidas (3s)
+       [estándar, acumulado] OA=0.9450 mIoU(todas, con bg)=0.7508 mIoU(dientes, conBg)=0.7370 mIoU(dientes, tesis)=0.8979 mAcc=0.9437 IoU_bg=0.9446
+       n_valid=89/95 ignoradas=[3, 20, 26, 28, 45, 93] | F1macro=0.9330 F1d21=0.9667 IoUmacro=0.9115 acc_all=0.9450 pred_bg=0.7567
+       [dientes] F1 tesis -> F1 estricta (conBg) | IoU tesis -> IoU estricta
+          d11: F1 0.9698 -> 0.8872 | IoU 0.9506 -> 0.8063
+          d21: F1 0.9667 -> 0.8825 | IoU 0.9449 -> 0.8003
+          d22: F1 0.9449 -> 0.8362 | IoU 0.9160 -> 0.7365
+
+================ RESUMEN ================
+ref_capped                   runs=1  F1macro=0.9330  F1d21=0.9667  IoUmacro=0.9115  acc_all=0.9450  F1macro(conBg)=0.8211  F1d21(conBg)=0.8825
+
+[OK] Resultados en /home/htaucare/Tesis_Amaro/inferencia_cruzada/dgcnn/al__en__NO  (summary.md / summary.json / per_sample_*.csv / per_class_*.csv)

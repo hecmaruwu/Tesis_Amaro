@@ -1,0 +1,43 @@
+{
+  "script_name": "pointnet_classic_final_v8_patch.py",
+  "start_time": "2026-11-28T15:17:13",
+  "data_dir": "data/Teeth_3ds/fixed_split/8192/random_upper_only_splitseed21_subseed42_aug2_ALIGNED_NATURAL",
+  "out_dir": "outputs/pointnet_classic/aug_aligned_multisplit/exp03_natural_aug2_aligned_splitseed21",
+  "device": "cuda",
+  "seed": 42,
+  "num_classes": 15,
+  "bg_index": 0,
+  "bg_weight": 0.03,
+  "d21_internal": 8,
+  "epochs": 120,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "weight_decay": 0.0001,
+  "dropout": 0.5,
+  "grad_clip": 1.0,
+  "use_amp": true,
+  "normalize_unit_sphere": true,
+  "train_metrics_eval": false,
+  "infer_examples": 12,
+  "do_infer": false,
+  "infer_split": "test",
+  "infer_num_workers": null,
+  "index_csv": "",
+  "neighbor_teeth": "d11:1,d22:9",
+  "neighbor_eval_split": "both",
+  "neighbor_every": 1,
+  "neighbor_parsed": [
+    [
+      "d11",
+      1
+    ],
+    [
+      "d22",
+      9
+    ]
+  ],
+  "end_time": "2026-11-28T15:36:04",
+  "elapsed_sec": 1131.1271266937256,
+  "best_epoch": 82,
+  "best_val_d21_f1": 0.9430457517913382
+}

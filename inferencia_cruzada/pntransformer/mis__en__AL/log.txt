@@ -1,0 +1,18 @@
+[model] pntransformer (PointNetTransformerSegFast de pointnettransformer_classic_final_v5_patch.py) | kwargs={'num_classes': 15, 'd_model': 256, 'embed_hidden': 128, 'depth': 4, 'nhead': 8, 'dim_feedforward': 512, 'dropout': 0.05, 'use_pos_mlp': True, 'pos_hidden': 128, 'norm_first': True, 'activation': 'gelu', 'head_hidden': 256, 'head_dropout': 0.05, 'token_subsample': 2048, 'prop_k': 3, 'prop_chunk': 2048} | ckpt={'format': 'model', 'epoch': None} | device=cuda
+[setup] C=15 bg=0 d21=8 N=8192 out=/home/htaucare/Tesis_Amaro/inferencia_cruzada/pntransformer/mis__en__AL
+[eval] ref_capped: X=(95, 8192, 3)
+  [ref_capped] 20 muestras válidas (0s)
+  [ref_capped] 40 muestras válidas (1s)
+  [ref_capped] 60 muestras válidas (1s)
+  [ref_capped] 80 muestras válidas (1s)
+       [estándar, acumulado] OA=0.8703 mIoU(todas, con bg)=0.5469 mIoU(dientes, conBg)=0.5238 mIoU(dientes, tesis)=0.7642 mAcc=0.8619 IoU_bg=0.8702
+       n_valid=89/95 ignoradas=[3, 20, 26, 28, 45, 93] | F1macro=0.8421 F1d21=0.9121 IoUmacro=0.7702 acc_all=0.8703 pred_bg=0.6988
+       [dientes] F1 tesis -> F1 estricta (conBg) | IoU tesis -> IoU estricta
+          d11: F1 0.9039 -> 0.7527 | IoU 0.8350 -> 0.6227
+          d21: F1 0.9121 -> 0.7576 | IoU 0.8468 -> 0.6272
+          d22: F1 0.8521 -> 0.7013 | IoU 0.7633 -> 0.5597
+
+================ RESUMEN ================
+ref_capped                   runs=1  F1macro=0.8421  F1d21=0.9121  IoUmacro=0.7702  acc_all=0.8703  F1macro(conBg)=0.6740  F1d21(conBg)=0.7576
+
+[OK] Resultados en /home/htaucare/Tesis_Amaro/inferencia_cruzada/pntransformer/mis__en__AL  (summary.md / summary.json / per_sample_*.csv / per_class_*.csv)

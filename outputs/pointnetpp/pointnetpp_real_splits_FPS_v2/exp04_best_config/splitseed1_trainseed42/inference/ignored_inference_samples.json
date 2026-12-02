@@ -1,0 +1,8 @@
+{
+  "ignored_rows": [],
+  "n_ignored": 0,
+  "n_rendered": 20,
+  "infer_examples_requested": 20,
+  "infer_examples_rendered": 20,
+  "index_csv_used": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/merged_200000_safe_excl_wisdom_upper_only/index_test.csv"
+}

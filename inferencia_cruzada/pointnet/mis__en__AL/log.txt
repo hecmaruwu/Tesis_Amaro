@@ -1,0 +1,18 @@
+[model] pointnet (PointNetSeg de pointnet_classic_final_v8_patch.py) | kwargs={'num_classes': 15, 'dropout': 0.5} | ckpt={'format': 'model', 'epoch': None} | device=cuda
+[setup] C=15 bg=0 d21=8 N=8192 out=/home/htaucare/Tesis_Amaro/inferencia_cruzada/pointnet/mis__en__AL
+[eval] ref_capped: X=(95, 8192, 3)
+  [ref_capped] 20 muestras válidas (0s)
+  [ref_capped] 40 muestras válidas (1s)
+  [ref_capped] 60 muestras válidas (1s)
+  [ref_capped] 80 muestras válidas (1s)
+       [estándar, acumulado] OA=0.8630 mIoU(todas, con bg)=0.5473 mIoU(dientes, conBg)=0.5252 mIoU(dientes, tesis)=0.7889 mAcc=0.8753 IoU_bg=0.8576
+       n_valid=89/95 ignoradas=[3, 20, 26, 28, 45, 93] | F1macro=0.8641 F1d21=0.9383 IoUmacro=0.8076 acc_all=0.8630 pred_bg=0.6879
+       [dientes] F1 tesis -> F1 estricta (conBg) | IoU tesis -> IoU estricta
+          d11: F1 0.9312 -> 0.7704 | IoU 0.8822 -> 0.6456
+          d21: F1 0.9383 -> 0.7801 | IoU 0.8939 -> 0.6617
+          d22: F1 0.8634 -> 0.7145 | IoU 0.7871 -> 0.5778
+
+================ RESUMEN ================
+ref_capped                   runs=1  F1macro=0.8641  F1d21=0.9383  IoUmacro=0.8076  acc_all=0.8630  F1macro(conBg)=0.6756  F1d21(conBg)=0.7801
+
+[OK] Resultados en /home/htaucare/Tesis_Amaro/inferencia_cruzada/pointnet/mis__en__AL  (summary.md / summary.json / per_sample_*.csv / per_class_*.csv)
