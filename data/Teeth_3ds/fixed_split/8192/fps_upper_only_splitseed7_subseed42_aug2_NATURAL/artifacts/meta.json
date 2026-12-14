@@ -1,0 +1,124 @@
+{
+  "script_name": "augmentation_and_split_paperlike_v3_sampleo_FPS_SAFE_RESUME.py",
+  "dataset_dir": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/merged_200000_safe_excl_wisdom_upper_only_splitseed7",
+  "out_dir": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/fixed_split/8192/fps_upper_only_splitseed7_subseed42_aug2_NATURAL",
+  "N": 8192,
+  "sampling_method": "fps",
+  "cap_bg_raw": null,
+  "cap_bg_frac_resolved": null,
+  "bg_id": 0,
+  "seed": 42,
+  "use_augmentation": true,
+  "augment_times": 2,
+  "augmentation": {
+    "rotate_deg": 15.0,
+    "jitter_sigma": 0.005,
+    "jitter_clip": 0.02,
+    "scale_min": 0.95,
+    "scale_max": 1.05,
+    "dropout_rate": 0.05
+  },
+  "fps": {
+    "fps_pool_multiplier": 4.0
+  },
+  "curvature": {
+    "curvature_ratio": 0.35,
+    "curvature_k": 16,
+    "curvature_max_candidates": 50000,
+    "curvature_temperature": 0.35,
+    "curvature_deterministic_top": false
+  },
+  "boundary_labels": {
+    "boundary_ratio": 0.45,
+    "boundary_k": 16,
+    "boundary_max_candidates": 60000,
+    "boundary_fill_method": "fps",
+    "supervised_sampling_note": "boundary_labels usa etiquetas para detectar bordes; reportar como estrategia supervisada/ablation."
+  },
+  "ensure_coverage": true,
+  "coverage_moves": {
+    "val": 0,
+    "test": 0
+  },
+  "splits": {
+    "train": {
+      "X_shape": [
+        2280,
+        8192,
+        3
+      ],
+      "Y_shape": [
+        2280,
+        8192
+      ],
+      "eda": {
+        "min": 0,
+        "max": 14,
+        "unique": 15,
+        "bg_frac": 0.7712534051192435
+      }
+    },
+    "val": {
+      "X_shape": [
+        95,
+        8192,
+        3
+      ],
+      "Y_shape": [
+        95,
+        8192
+      ],
+      "eda": {
+        "min": 0,
+        "max": 14,
+        "unique": 15,
+        "bg_frac": 0.7786865234375
+      }
+    },
+    "test": {
+      "X_shape": [
+        95,
+        8192,
+        3
+      ],
+      "Y_shape": [
+        95,
+        8192
+      ],
+      "eda": {
+        "min": 0,
+        "max": 14,
+        "unique": 15,
+        "bg_frac": 0.7517025596217105
+      }
+    }
+  },
+  "num_classes": 15,
+  "label_ids_original": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "save_compressed": true,
+  "safe_resume": {
+    "use_safe_resume": true,
+    "resume_cache_dir": null,
+    "overwrite_resume_cache": false,
+    "cleanup_resume_cache": false,
+    "note": "El cache por muestra no cambia los outputs finales; solo permite continuar si el proceso se interrumpe."
+  },
+  "elapsed_sec": 44891.772054195404,
+  "traceability_note": "Este script mantiene el orden de muestras heredado del merged, pero no escribe index_*.csv. Ejecutar create_traceability_indices_for_fixed_split.py para restaurar trazabilidad explícita."
+}

@@ -1,0 +1,192 @@
+PLAN (propuesta): ahora 2026-12-03 14:59 | STOP_AT=2026-12-13 12:00 | horas acumuladas en serie, sin pausas
+ESTADO             ID                                               MIN   ACUM_H  TERMINA
+FALTA              infer_fps_dgcnn_s1                                 3      0,1  03-dic 15:02
+FALTA              infer_fps_dgcnn_s7                                 3      0,1  03-dic 15:05
+FALTA              infer_fps_dgcnn_s21                                3      0,1  03-dic 15:08
+FALTA              infer_fps_dgcnn_s42                                3      0,2  03-dic 15:11
+FALTA              infer_fps_dgcnn_s100                               3      0,2  03-dic 15:14
+FALTA              infer_fps_pointnetpp_s1                            3      0,3  03-dic 15:17
+FALTA              infer_fps_pointnetpp_s7                            3      0,3  03-dic 15:20
+FALTA              infer_fps_pointnetpp_s21                           3      0,4  03-dic 15:23
+FALTA              infer_fps_pointnetpp_s42                           3      0,5  03-dic 15:26
+FALTA              infer_fps_pointnetpp_s100                          3      0,5  03-dic 15:29
+FALTA              infer_fps_pointnet_s1                              3      0,6  03-dic 15:32
+FALTA              infer_fps_pointnet_s7                              3      0,6  03-dic 15:35
+FALTA              infer_fps_pointnet_s21                             3      0,7  03-dic 15:38
+FALTA              infer_fps_pointnet_s42                             3      0,7  03-dic 15:41
+FALTA              infer_fps_pointnet_s100                            3      0,8  03-dic 15:44
+FALTA              infer_fps_transformer_s1                           3      0,8  03-dic 15:47
+FALTA              infer_fps_transformer_s7                           3      0,8  03-dic 15:50
+FALTA              infer_fps_transformer_s21                          3      0,9  03-dic 15:53
+FALTA              infer_fps_transformer_s42                          3      0,9  03-dic 15:56
+FALTA              infer_fps_transformer_s100                         3      1,0  03-dic 15:59
+FALTA              seed_pointnetpp_s1_ts43                          365      7,1  03-dic 22:04
+FALTA              seed_dgcnn_s1_ts43                               390     13,6  04-dic 04:34
+FALTA              seed_pointnetpp_s1_ts44                          365     19,7  04-dic 10:39
+FALTA              seed_dgcnn_s1_ts44                               390     26,2  04-dic 17:09
+FALTA              kfold_pointnetpp                                1560     52,2  05-dic 19:09
+SIN_DATASET        noaug8_random_cap08_pointnet_s1                   10     52,3  05-dic 19:19
+SIN_DATASET        noaug8_random_cap08_transformer_s1                25     52,8  05-dic 19:44
+SIN_DATASET        noaug8_random_cap08_pointnetpp_s1                106     54,5  05-dic 21:30
+SIN_DATASET        noaug8_random_cap08_dgcnn_s1                     166     57,3  06-dic 00:16
+SIN_DATASET        noaug8_random_nat_pointnet_s1                      9     57,4  06-dic 00:25
+SIN_DATASET        noaug8_random_nat_transformer_s1                  22     57,8  06-dic 00:47
+SIN_DATASET        noaug8_random_nat_pointnetpp_s1                   95     59,4  06-dic 02:22
+SIN_DATASET        noaug8_random_nat_dgcnn_s1                       149     61,9  06-dic 04:51
+SIN_DATASET        noaug8_random_cap08_pointnet_s7                   10     62,0  06-dic 05:01
+SIN_DATASET        noaug8_random_cap08_transformer_s7                25     62,5  06-dic 05:26
+SIN_DATASET        noaug8_random_cap08_pointnetpp_s7                106     64,2  06-dic 07:12
+SIN_DATASET        noaug8_random_cap08_dgcnn_s7                     166     67,0  06-dic 09:58
+SIN_DATASET        noaug8_random_nat_pointnet_s7                      9     67,1  06-dic 10:07
+SIN_DATASET        noaug8_random_nat_transformer_s7                  22     67,5  06-dic 10:29
+SIN_DATASET        noaug8_random_nat_pointnetpp_s7                   95     69,1  06-dic 12:04
+SIN_DATASET        noaug8_random_nat_dgcnn_s7                       149     71,6  06-dic 14:33
+SIN_DATASET        noaug8_random_cap08_pointnet_s21                  10     71,7  06-dic 14:43
+SIN_DATASET        noaug8_random_cap08_transformer_s21               25     72,2  06-dic 15:08
+SIN_DATASET        noaug8_random_cap08_pointnetpp_s21               106     73,9  06-dic 16:54
+SIN_DATASET        noaug8_random_cap08_dgcnn_s21                    166     76,7  06-dic 19:40
+SIN_DATASET        noaug8_random_nat_pointnet_s21                     9     76,8  06-dic 19:49
+SIN_DATASET        noaug8_random_nat_transformer_s21                 22     77,2  06-dic 20:11
+SIN_DATASET        noaug8_random_nat_pointnetpp_s21                  95     78,8  06-dic 21:46
+SIN_DATASET        noaug8_random_nat_dgcnn_s21                      149     81,3  07-dic 00:15
+SIN_DATASET        noaug8_random_cap08_pointnet_s100                 10     81,4  07-dic 00:25
+SIN_DATASET        noaug8_random_cap08_transformer_s100              25     81,8  07-dic 00:50
+SIN_DATASET        noaug8_random_cap08_pointnetpp_s100              106     83,6  07-dic 02:36
+SIN_DATASET        noaug8_random_cap08_dgcnn_s100                   166     86,4  07-dic 05:22
+SIN_DATASET        noaug8_random_nat_pointnet_s100                    9     86,5  07-dic 05:31
+SIN_DATASET        noaug8_random_nat_transformer_s100                22     86,9  07-dic 05:53
+SIN_DATASET        noaug8_random_nat_pointnetpp_s100                 95     88,5  07-dic 07:28
+SIN_DATASET        noaug8_random_nat_dgcnn_s100                     149     91,0  07-dic 09:57
+FALTA              kfold_dgcnn                                     1850    121,8  08-dic 16:47
+FALTA              aug12_random_cap08_pointnet_s1                    28    122,3  08-dic 17:15
+FALTA              aug12_random_cap08_transformer_s1                 62    123,3  08-dic 18:17
+FALTA              aug12_random_nat_pointnet_s1                      25    123,7  08-dic 18:42
+FALTA              aug12_random_nat_transformer_s1                   55    124,6  08-dic 19:37
+FALTA              aug12_random_cap08_pointnet_s7                    28    125,1  08-dic 20:05
+FALTA              aug12_random_cap08_transformer_s7                 62    126,1  08-dic 21:07
+FALTA              aug12_random_nat_pointnet_s7                      25    126,5  08-dic 21:32
+FALTA              aug12_random_nat_transformer_s7                   55    127,5  08-dic 22:27
+FALTA              aug12_random_cap08_pointnet_s21                   28    127,9  08-dic 22:55
+FALTA              aug12_random_cap08_transformer_s21                62    129,0  08-dic 23:57
+FALTA              aug12_random_nat_pointnet_s21                     25    129,4  09-dic 00:22
+FALTA              aug12_random_nat_transformer_s21                  55    130,3  09-dic 01:17
+FALTA              aug12_random_cap08_pointnet_s100                  28    130,8  09-dic 01:45
+FALTA              aug12_random_cap08_transformer_s100               62    131,8  09-dic 02:47
+FALTA              aug12_random_nat_pointnet_s100                    25    132,2  09-dic 03:12
+FALTA              aug12_random_nat_transformer_s100                 55    133,1  09-dic 04:07
+SIN_DATASET        fps8_cap08_noaug_pointnet_s1                      13    133,3  09-dic 04:20
+SIN_DATASET        fps8_cap08_noaug_transformer_s1                   35    133,9  09-dic 04:55
+SIN_DATASET        fps8_cap08_noaug_pointnetpp_s1                   120    135,9  09-dic 06:55
+SIN_DATASET        fps8_cap08_noaug_dgcnn_s1                        235    139,8  09-dic 10:50
+SIN_DATASET        fps8_cap08_noaug_pointnet_s7                      13    140,1  09-dic 11:03
+SIN_DATASET        fps8_cap08_noaug_transformer_s7                   35    140,7  09-dic 11:38
+SIN_DATASET        fps8_cap08_noaug_pointnetpp_s7                   120    142,7  09-dic 13:38
+SIN_DATASET        fps8_cap08_noaug_dgcnn_s7                        235    146,6  09-dic 17:33
+SIN_DATASET        fps8_cap08_noaug_pointnet_s21                     13    146,8  09-dic 17:46
+SIN_DATASET        fps8_cap08_noaug_transformer_s21                  35    147,4  09-dic 18:21
+SIN_DATASET        fps8_cap08_noaug_pointnetpp_s21                  120    149,4  09-dic 20:21
+SIN_DATASET        fps8_cap08_noaug_dgcnn_s21                       235    153,3  10-dic 00:16
+FALTA              fps8_cap08_noaug_pointnet_s42                     13    153,5  10-dic 00:29
+FALTA              fps8_cap08_noaug_transformer_s42                  35    154,1  10-dic 01:04
+FALTA              fps8_cap08_noaug_pointnetpp_s42                  120    156,1  10-dic 03:04
+FALTA              fps8_cap08_noaug_dgcnn_s42                       235    160,0  10-dic 06:59
+SIN_DATASET        fps8_cap08_noaug_pointnet_s100                    13    160,2  10-dic 07:12
+SIN_DATASET        fps8_cap08_noaug_transformer_s100                 35    160,8  10-dic 07:47
+SIN_DATASET        fps8_cap08_noaug_pointnetpp_s100                 120    162,8  10-dic 09:47
+SIN_DATASET        fps8_cap08_noaug_dgcnn_s100                      235    166,7  10-dic 13:42
+SIN_DATASET        fps8_nat_noaug_pointnet_s1                        11    166,9  10-dic 13:53
+SIN_DATASET        fps8_nat_noaug_transformer_s1                     31    167,4  10-dic 14:24
+SIN_DATASET        fps8_nat_noaug_pointnetpp_s1                     108    169,2  10-dic 16:12
+SIN_DATASET        fps8_nat_noaug_pointnet_s7                        11    169,4  10-dic 16:23
+SIN_DATASET        fps8_nat_noaug_transformer_s7                     31    169,9  10-dic 16:54
+SIN_DATASET        fps8_nat_noaug_pointnetpp_s7                     108    171,7  10-dic 18:42
+SIN_DATASET        fps8_nat_noaug_pointnet_s21                       11    171,9  10-dic 18:53
+SIN_DATASET        fps8_nat_noaug_transformer_s21                    31    172,4  10-dic 19:24
+SIN_DATASET        fps8_nat_noaug_pointnetpp_s21                    108    174,2  10-dic 21:12
+SIN_DATASET        fps8_nat_noaug_pointnet_s42                       11    174,4  10-dic 21:23
+SIN_DATASET        fps8_nat_noaug_transformer_s42                    31    174,9  10-dic 21:54
+SIN_DATASET        fps8_nat_noaug_pointnetpp_s42                    108    176,7  10-dic 23:42
+SIN_DATASET        fps8_nat_noaug_pointnet_s100                      11    176,9  10-dic 23:53
+SIN_DATASET        fps8_nat_noaug_transformer_s100                   31    177,4  11-dic 00:24
+SIN_DATASET        fps8_nat_noaug_pointnetpp_s100                   108    179,2  11-dic 02:12
+SIN_DATASET        fps8_nat_aug_pointnet_s1                          18    179,5  11-dic 02:30
+SIN_DATASET        fps8_nat_aug_transformer_s1                       50    180,3  11-dic 03:20
+SIN_DATASET        fps8_nat_aug_pointnetpp_s1                       373    186,6  11-dic 09:33
+SIN_DATASET        fps8_nat_aug_pointnet_s7                          18    186,9  11-dic 09:51
+SIN_DATASET        fps8_nat_aug_transformer_s7                       50    187,7  11-dic 10:41
+SIN_DATASET        fps8_nat_aug_pointnetpp_s7                       373    193,9  11-dic 16:54
+SIN_DATASET        fps8_nat_aug_pointnet_s21                         18    194,2  11-dic 17:12
+SIN_DATASET        fps8_nat_aug_transformer_s21                      50    195,1  11-dic 18:02
+SIN_DATASET        fps8_nat_aug_pointnetpp_s21                      373    201,3  12-dic 00:15
+SIN_DATASET        fps8_nat_aug_pointnet_s42                         18    201,6  12-dic 00:33
+SIN_DATASET        fps8_nat_aug_transformer_s42                      50    202,4  12-dic 01:23
+SIN_DATASET        fps8_nat_aug_pointnetpp_s42                      373    208,6  12-dic 07:36
+SIN_DATASET        fps8_nat_aug_pointnet_s100                        18    208,9  12-dic 07:54
+SIN_DATASET        fps8_nat_aug_transformer_s100                     50    209,8  12-dic 08:44
+SIN_DATASET        fps8_nat_aug_pointnetpp_s100                     373    216,0  12-dic 14:57
+FALTA              noaug12_random_cap08_pointnet_s1                  12    216,2  12-dic 15:09
+FALTA              fpsaug12_cap08_pointnet_s1                        35    216,8  12-dic 15:44
+FALTA              fpsnoaug12_cap08_pointnet_s1                      15    217,0  12-dic 15:59
+FALTA              noaug12_random_nat_pointnet_s1                    10    217,2  12-dic 16:09
+FALTA              fpsaug12_nat_pointnet_s1                          31    217,7  12-dic 16:40
+FALTA              fpsnoaug12_nat_pointnet_s1                        13    217,9  12-dic 16:53
+FALTA              noaug12_random_cap08_transformer_s1               30    218,4  12-dic 17:23
+FALTA              fpsaug12_cap08_transformer_s1                     80    219,7  12-dic 18:43
+FALTA              fpsnoaug12_cap08_transformer_s1                   40    220,4  12-dic 19:23
+FALTA              noaug12_random_nat_transformer_s1                 27    220,8  12-dic 19:50
+FALTA              fpsaug12_nat_transformer_s1                       72    222,1  12-dic 21:02
+FALTA              fpsnoaug12_nat_transformer_s1                     36    222,7  12-dic 21:38
+FALTA              noaug12_random_cap08_pointnet_s7                  12    222,8  12-dic 21:50
+FALTA              fpsaug12_cap08_pointnet_s7                        35    223,4  12-dic 22:25
+FALTA              fpsnoaug12_cap08_pointnet_s7                      15    223,7  12-dic 22:40
+FALTA              noaug12_random_nat_pointnet_s7                    10    223,8  12-dic 22:50
+FALTA              fpsaug12_nat_pointnet_s7                          31    224,4  12-dic 23:21
+FALTA              fpsnoaug12_nat_pointnet_s7                        13    224,6  12-dic 23:34
+FALTA              noaug12_random_cap08_transformer_s7               30    225,1  13-dic 00:04
+FALTA              fpsaug12_cap08_transformer_s7                     80    226,4  13-dic 01:24
+FALTA              fpsnoaug12_cap08_transformer_s7                   40    227,1  13-dic 02:04
+FALTA              noaug12_random_nat_transformer_s7                 27    227,5  13-dic 02:31
+FALTA              fpsaug12_nat_transformer_s7                       72    228,7  13-dic 03:43
+FALTA              fpsnoaug12_nat_transformer_s7                     36    229,3  13-dic 04:19
+FALTA              noaug12_random_cap08_pointnet_s21                 12    229,5  13-dic 04:31
+FALTA              fpsaug12_cap08_pointnet_s21                       35    230,1  13-dic 05:06
+FALTA              fpsnoaug12_cap08_pointnet_s21                     15    230,4  13-dic 05:21
+FALTA              noaug12_random_nat_pointnet_s21                   10    230,5  13-dic 05:31
+FALTA              fpsaug12_nat_pointnet_s21                         31    231,1  13-dic 06:02
+FALTA              fpsnoaug12_nat_pointnet_s21                       13    231,3  13-dic 06:15
+FALTA              noaug12_random_cap08_transformer_s21              30    231,8  13-dic 06:45
+FALTA              fpsaug12_cap08_transformer_s21                    80    233,1  13-dic 08:05
+FALTA              fpsnoaug12_cap08_transformer_s21                  40    233,8  13-dic 08:45
+FALTA              noaug12_random_nat_transformer_s21                27    234,2  13-dic 09:12
+FALTA              fpsaug12_nat_transformer_s21                      72    235,4  13-dic 10:24
+FALTA              fpsnoaug12_nat_transformer_s21                    36    236,0  13-dic 11:00
+FALTA              noaug12_random_cap08_pointnet_s42                 12    236,2  13-dic 11:12
+FALTA              fpsaug12_cap08_pointnet_s42                       35    236,8  13-dic 11:47
+FALTA              fpsnoaug12_cap08_pointnet_s42                     15    237,1  13-dic 12:02  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              noaug12_random_nat_pointnet_s42                   10    237,2  13-dic 12:12  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsaug12_nat_pointnet_s42                         31    237,7  13-dic 12:43  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsnoaug12_nat_pointnet_s42                       13    237,9  13-dic 12:56  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              noaug12_random_cap08_transformer_s42              30    238,4  13-dic 13:26  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsaug12_cap08_transformer_s42                    80    239,8  13-dic 14:46  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsnoaug12_cap08_transformer_s42                  40    240,4  13-dic 15:26  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              noaug12_random_nat_transformer_s42                27    240,9  13-dic 15:53  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsaug12_nat_transformer_s42                      72    242,1  13-dic 17:05  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsnoaug12_nat_transformer_s42                    36    242,7  13-dic 17:41  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              noaug12_random_cap08_pointnet_s100                12    242,9  13-dic 17:53  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsaug12_cap08_pointnet_s100                      35    243,5  13-dic 18:28  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsnoaug12_cap08_pointnet_s100                    15    243,7  13-dic 18:43  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              noaug12_random_nat_pointnet_s100                  10    243,9  13-dic 18:53  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsaug12_nat_pointnet_s100                        31    244,4  13-dic 19:24  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsnoaug12_nat_pointnet_s100                      13    244,6  13-dic 19:37  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              noaug12_random_cap08_transformer_s100             30    245,1  13-dic 20:07  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsaug12_cap08_transformer_s100                   80    246,5  13-dic 21:27  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsnoaug12_cap08_transformer_s100                 40    247,1  13-dic 22:07  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              noaug12_random_nat_transformer_s100               27    247,6  13-dic 22:34  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsaug12_nat_transformer_s100                     72    248,8  13-dic 23:46  <- NO ALCANZA ANTES DE STOP_AT
+FALTA              fpsnoaug12_nat_transformer_s100                   36    249,4  14-dic 00:22  <- NO ALCANZA ANTES DE STOP_AT
+SIN_DATASET        fps8_nat_noaug_dgcnn_s1                          211    252,9  14-dic 03:53  <- NO ALCANZA ANTES DE STOP_AT
+SIN_DATASET        fps8_nat_noaug_dgcnn_s7                          211    256,4  14-dic 07:24  <- NO ALCANZA ANTES DE STOP_AT
+SIN_DATASET        fps8_nat_noaug_dgcnn_s21                         211    259,9  14-dic 10:55  <- NO ALCANZA ANTES DE STOP_AT
+SIN_DATASET        fps8_nat_noaug_dgcnn_s42                         211    263,4  14-dic 14:26  <- NO ALCANZA ANTES DE STOP_AT
+SIN_DATASET        fps8_nat_noaug_dgcnn_s100                        211    267,0  14-dic 17:57  <- NO ALCANZA ANTES DE STOP_AT
+Total por hacer: 267,0 h  (termina 14-dic 17:57 si todo corre sin pausas)

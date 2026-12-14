@@ -1,0 +1,39 @@
+{
+  "n_samples": 950,
+  "n_points": 200000,
+  "n_classes": 15,
+  "seed": 42,
+  "script": "06_make_kfold.py",
+  "derived_from": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/merged_200000_safe_excl_wisdom_upper_only_splitseed42",
+  "split_by_patient": true,
+  "patient_leak": {
+    "train&val": 0,
+    "train&test": 0,
+    "val&test": 0
+  },
+  "ratios": {
+    "train": 0.7,
+    "val": 0.1,
+    "test": 0.2
+  },
+  "kfold": {
+    "k": 5,
+    "seed": 42,
+    "seed_used": 42,
+    "attempt": 0,
+    "val_target": 95,
+    "n_groups": 950,
+    "fingerprint_sha1": "1421228a3485572df496bae82206d02d2bf5e116",
+    "prefix": "merged_200000_safe_excl_wisdom_upper_only_kfold5seed42",
+    "src_merged": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/merged_200000_safe_excl_wisdom_upper_only_splitseed42",
+    "index_dir": "/home/htaucare/trazabilidad_splitseed42",
+    "coverage_ok": true,
+    "assignment_csv": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/kfold_assignments/merged_200000_safe_excl_wisdom_upper_only_kfold5seed42_assignment.csv",
+    "fold": 1,
+    "n_train": 665,
+    "n_val": 95,
+    "n_test": 190
+  },
+  "index_has_row_i": true,
+  "created": "2026-12-01 15:53:14"
+}
