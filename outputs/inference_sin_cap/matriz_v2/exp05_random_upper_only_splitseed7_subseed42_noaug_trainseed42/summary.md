@@ -1,0 +1,16 @@
+# Inferencia sin control de fondo — dgcnn
+
+- checkpoint: `outputs/dgcnn/matriz_v2/exp05_random_upper_only_splitseed7_subseed42_noaug_trainseed42/best.pt`
+- N = 8192, semillas de submuestreo: [42, 43, 44, 45, 46]
+
+| condición | runs | n válidas | F1 macro | IoU macro | F1 d21 | IoU d21 | acc sin bg | acc total | pred bg frac | F1 macro (con bg) | F1 d21 (con bg) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| ref_capped | 1 | 92 | 0.9154 | 0.8891 | 0.9598 | 0.9355 | 0.9330 | 0.9223 | 0.7360 | 0.7644 | 0.8480 |
+
+## Métricas estándar (matriz de confusión acumulada sobre todo el test)
+
+| condición | OA (todos los puntos) | mIoU todas las clases (incl. fondo) | mIoU dientes (cuenta fondo como FP) | mIoU dientes (excluye gt fondo, como tesis) | mAcc por clase | IoU fondo |
+|---|---|---|---|---|---|---|
+| ref_capped | 0.9223 | 0.6846 | 0.6678 | 0.8760 | 0.9310 | 0.9194 |
+
+F1/IoU/d21 de la tesis EXCLUYEN los puntos con etiqueta fondo (gt==bg); las columnas «con bg» son extra y sí los cuentan como posibles falsos positivos.
