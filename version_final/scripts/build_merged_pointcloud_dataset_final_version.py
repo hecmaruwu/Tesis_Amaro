@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
+
+build_merged_pointcloud_dataset_final_version.py
+
 Construye un dataset "por paciente" (pid) combinando upper+lower (si existen),
 y *opcionalmente* añade características geométricas a cada punto:
   - Normales (nx, ny, nz)
