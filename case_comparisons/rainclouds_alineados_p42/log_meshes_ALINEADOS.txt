@@ -1,0 +1,25 @@
+run_meta antiguos encontrados (de más viejo a más nuevo):
+   /home/htaucare/Tesis_Amaro/case_comparisons/qualitative_plotly_mesh_views_v5_all_status/run_meta_qualitative_plotly_v5_clean_titles.json
+
+USO el más nuevo: /home/htaucare/Tesis_Amaro/case_comparisons/qualitative_plotly_mesh_views_v5_all_status/run_meta_qualitative_plotly_v5_clean_titles.json
+pacientes de ese run antiguo: ['best__row91__01MAVT6A_upper', 'closest_to_median__row89__015RHV4X_upper', 'worst__row71__3EU06ZN9_upper']
+ajustes antiguos: {'intermediate': 'median', 'views': ['isometrica', 'frontal', 'lateral_derecha', 'oclusal_superior'], 'color_mode': 'status', 'zoom': 1.0, 'zoom_by_view': {}, 'width': 1400, 'height': 2300, 'sync_cameras': False, 'ascii_titles': False, 'hide_main_title': False, 'hide_subplot_titles': False}
+
+malla nueva best: /home/htaucare/Tesis_Amaro/data/Teeth_3ds/raw/data_part_2/upper/VXRFUE19/VXRFUE19_upper.obj | existe: True
+malla nueva median: /home/htaucare/Tesis_Amaro/data/Teeth_3ds/raw/data_part_1/upper/EUCFQ9KW/EUCFQ9KW_upper.obj | existe: True
+malla nueva worst: /home/htaucare/Tesis_Amaro/data/Teeth_3ds/raw/data_part_5/upper/3EU06ZN9/3EU06ZN9_upper.obj | existe: True
+
+malla antigua del peor caso es idéntica a la malla cruda actual: True
+
+argumentos que uso: --out_dir /home/htaucare/Tesis_Amaro/case_comparisons/qualitative_plotly_mesh_views_v5_ALINEADOS --intermediate median --views isometrica frontal lateral_derecha oclusal_superior --zoom 1.0 --color_mode status --width 1400 --height 2300 --write_html 
+
+[OK] HTML: /home/htaucare/Tesis_Amaro/case_comparisons/qualitative_plotly_mesh_views_v5_ALINEADOS/qualitative_cases_median_status_isometrica.html
+[OK] HTML: /home/htaucare/Tesis_Amaro/case_comparisons/qualitative_plotly_mesh_views_v5_ALINEADOS/qualitative_cases_median_status_frontal.html
+[OK] HTML: /home/htaucare/Tesis_Amaro/case_comparisons/qualitative_plotly_mesh_views_v5_ALINEADOS/qualitative_cases_median_status_lateral_derecha.html
+[OK] HTML: /home/htaucare/Tesis_Amaro/case_comparisons/qualitative_plotly_mesh_views_v5_ALINEADOS/qualitative_cases_median_status_oclusal_superior.html
+[OK] Metadata: /home/htaucare/Tesis_Amaro/case_comparisons/qualitative_plotly_mesh_views_v5_ALINEADOS/run_meta_qualitative_plotly_v5_clean_titles.json
+[OK] Cámaras base: /home/htaucare/Tesis_Amaro/case_comparisons/qualitative_plotly_mesh_views_v5_ALINEADOS/camera_presets_base_v5.json
+[DONE] Finalizado sin Kaleido, sin Chrome y sin PNG Matplotlib.
+
+cámaras idénticas a las del run antiguo: True
+pacientes del run nuevo: ['VXRFUE19_upper', 'EUCFQ9KW_upper', '3EU06ZN9_upper']

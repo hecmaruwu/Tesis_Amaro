@@ -1,0 +1,21 @@
+
+==========================================================================================
+[MODEL] pointnet
+ script_path=/home/htaucare/Tesis_Amaro/scripts_last_version/pointnet_classic_final_v8_patch.py
+ out_dir=/home/htaucare/Tesis_Amaro/outputs/pointnet_classic/aug_aligned_check/exp03_cap08_aug2_aligned
+ ckpt=/home/htaucare/Tesis_Amaro/outputs/pointnet_classic/aug_aligned_check/exp03_cap08_aug2_aligned/best.pt
+ data_dir=/home/htaucare/Tesis_Amaro/data/Teeth_3ds/fixed_split/8192/random_upper_only_seed42_aug2_ALIGNED
+ C=15 normalize=True device=cpu
+==========================================================================================
+[pointnet] clase usada: PointNetSeg
+[pointnet] instantiate: OK kwargs={'num_classes': 15, 'dropout': 0.5}
+[pointnet] checkpoint load: strict=True
+/home/htaucare/miniconda3/envs/enviroment/lib/python3.10/site-packages/torch/utils/data/dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+[pointnet] OK exportados=3 ignored_only_bg=0
+[pointnet] predictions_dir=/home/htaucare/Tesis_Amaro/outputs/pointnet_classic/aug_aligned_check/exp03_cap08_aug2_aligned/inference/predictions
+
+==========================================================================================
+FINAL: ok=1 errors=0
+summary=/home/htaucare/Tesis_Amaro/outputs/predictions_export_summary_all_models.json
+==========================================================================================

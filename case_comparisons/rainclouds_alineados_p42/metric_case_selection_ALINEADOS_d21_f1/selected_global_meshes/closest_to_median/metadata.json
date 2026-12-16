@@ -1,0 +1,15 @@
+{
+  "selection_type": "closest_to_median",
+  "row_i": 17,
+  "sample_name": "",
+  "jaw": "",
+  "source_path": "",
+  "score_composite": 0.9646173555726475,
+  "d21_f1": 0.9632255070582687,
+  "d21_iou": 0.9293588155063399,
+  "f1_macro": 0.9766340774855009,
+  "iou_macro": 0.9553843306885519,
+  "models_available": "PointNet,PointNetPP,DGCNN,PointNetTransformer",
+  "n_candidates_found": 0,
+  "copied_files": []
+}

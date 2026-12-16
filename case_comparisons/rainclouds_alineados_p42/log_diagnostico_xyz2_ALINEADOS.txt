@@ -1,0 +1,18 @@
+
+== best: fila 92 paciente VXRFUE19
+  centroide guardado=[-0. -0. -0.] radio máx=1.0000 | centroide corregido=[-0.0004 -0.0021  0.0166] radio máx=0.9947
+  hipótesis "se renormalizó cada muestra" (centrar y dividir por radio máx): dif max=6.96e-08 media=1.73e-08
+  ajuste lineal+traslación corregido->guardado: residuo max=4.86e-08 media=8.39e-09
+  escala por eje=[1.0053 1.0053 1.0053] | giro=0.00 grados | traslación=[ 0.0005  0.0021 -0.0167]
+
+== median: fila 47 paciente EUCFQ9KW
+  centroide guardado=[ 0.  0. -0.] radio máx=1.0000 | centroide corregido=[-0.0087 -0.007   0.0196] radio máx=1.0173
+  hipótesis "se renormalizó cada muestra" (centrar y dividir por radio máx): dif max=9.12e-08 media=2.08e-08
+  ajuste lineal+traslación corregido->guardado: residuo max=5.68e-08 media=8.73e-09
+  escala por eje=[0.983 0.983 0.983] | giro=0.00 grados | traslación=[ 0.0085  0.0069 -0.0193]
+
+== worst: fila 71 paciente 3EU06ZN9
+  centroide guardado=[-0.  0.  0.] radio máx=1.0000 | centroide corregido=[ 0.0134  0.0224 -0.0258] radio máx=0.9748
+  hipótesis "se renormalizó cada muestra" (centrar y dividir por radio máx): dif max=9.31e-08 media=2.23e-08
+  ajuste lineal+traslación corregido->guardado: residuo max=5.76e-08 media=6.82e-09
+  escala por eje=[1.0258 1.0258 1.0258] | giro=0.00 grados | traslación=[-0.0137 -0.023   0.0264]

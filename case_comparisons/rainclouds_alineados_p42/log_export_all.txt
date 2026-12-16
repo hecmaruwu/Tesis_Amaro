@@ -1,0 +1,67 @@
+
+==========================================================================================
+[MODEL] pointnet
+ script_path=/home/htaucare/Tesis_Amaro/scripts_last_version/pointnet_classic_final_v8_patch.py
+ out_dir=/home/htaucare/Tesis_Amaro/outputs/pointnet_classic/aug_aligned_check/exp03_cap08_aug2_aligned
+ ckpt=/home/htaucare/Tesis_Amaro/outputs/pointnet_classic/aug_aligned_check/exp03_cap08_aug2_aligned/best.pt
+ data_dir=/home/htaucare/Tesis_Amaro/data/Teeth_3ds/fixed_split/8192/random_upper_only_seed42_aug2_ALIGNED
+ C=15 normalize=True device=cpu
+==========================================================================================
+[pointnet] clase usada: PointNetSeg
+[pointnet] instantiate: OK kwargs={'num_classes': 15, 'dropout': 0.5}
+[pointnet] checkpoint load: strict=True
+/home/htaucare/miniconda3/envs/enviroment/lib/python3.10/site-packages/torch/utils/data/dataloader.py:666: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  warnings.warn(warn_msg)
+[pointnet] OK exportados=89 ignored_only_bg=6
+[pointnet] predictions_dir=/home/htaucare/Tesis_Amaro/outputs/pointnet_classic/aug_aligned_check/exp03_cap08_aug2_aligned/inference/predictions
+
+==========================================================================================
+[MODEL] pointnetpp
+ script_path=/home/htaucare/Tesis_Amaro/scripts_last_version/pointnetpp_classic_final_v1_patch.py
+ out_dir=/home/htaucare/Tesis_Amaro/outputs/pointnetpp/aug_aligned_check/exp04_cap08_aug2_aligned
+ ckpt=/home/htaucare/Tesis_Amaro/outputs/pointnetpp/aug_aligned_check/exp04_cap08_aug2_aligned/best.pt
+ data_dir=/home/htaucare/Tesis_Amaro/data/Teeth_3ds/fixed_split/8192/random_upper_only_seed42_aug2_ALIGNED
+ C=15 normalize=True device=cpu
+==========================================================================================
+[pointnetpp] clase usada: PointNetPP_Seg
+[pointnetpp] instantiate: OK kwargs={'num_classes': 15, 'sa1_npoint': 1024, 'sa1_radius': 0.1, 'sa1_nsample': 32, 'sa2_npoint': 256, 'sa2_radius': 0.2, 'sa2_nsample': 32, 'sa3_npoint': 64, 'sa3_radius': 0.4, 'sa3_nsample': 32, 'dropout': 0.5}
+[pointnetpp] checkpoint load: strict=True
+[pointnetpp] OK exportados=89 ignored_only_bg=6
+[pointnetpp] predictions_dir=/home/htaucare/Tesis_Amaro/outputs/pointnetpp/aug_aligned_check/exp04_cap08_aug2_aligned/inference/predictions
+
+==========================================================================================
+[MODEL] dgcnn
+ script_path=/home/htaucare/Tesis_Amaro/scripts_last_version/train_dgcnn_classic_only_fixed_v9_patch.py
+ out_dir=/home/htaucare/Tesis_Amaro/outputs/dgcnn/aug_aligned_check/exp05_cap08_aug2_aligned
+ ckpt=/home/htaucare/Tesis_Amaro/outputs/dgcnn/aug_aligned_check/exp05_cap08_aug2_aligned/best.pt
+ data_dir=/home/htaucare/Tesis_Amaro/data/Teeth_3ds/fixed_split/8192/random_upper_only_seed42_aug2_ALIGNED
+ C=15 normalize=True device=cpu
+==========================================================================================
+[dgcnn] clase usada: DGCNN_Seg
+[dgcnn] instantiate: OK kwargs={'num_classes': 15, 'k': 20, 'emb_dims': 768, 'dropout': 0.5, 'knn_chunk_size': 1024}
+[dgcnn] checkpoint load: strict=False | missing=37 unexpected=10 | strict_error=RuntimeError: Error(s) in loading state_dict for DGCNN_Seg:
+	Missing key(s) in state_dict: "ec1.net.0.weight", "ec1.net.1.weight", "ec1.net.1.bias", "ec1.net.1.running_mean", "ec1.net.1.running_var", "ec2.net.0.weight", "ec2.net.1.weight", "ec2.net.1.bias", "ec2.net.1.running_mean", "ec2.net.1.running_var", "ec3.net.0.weight", "ec3.net.1.weight", "ec3.net.1.bias", "ec3.net.1.running_mean", "ec3.net.1.running_var", "ec4.net.0.weight", "ec4.net.1.weight", "ec4.net.1.bias", "ec4.net.1.running_mean", "ec4.net.1.running_var", "fuse.0.weight", "fuse.1.weight", "fuse.1.bias", "fuse.1.running_mean", "fuse.1.running_var", "head.0.weight", "head.1.weight", "head.1.bias", "head.1.running_mean", "head.1.running_var", "head.4.weight", "head.5.weight", "head.5.bias", "head.5.running_mean", "head.5.running_var", "head.8.weight", "head.8.bias". 
+	Unexpected key(s) in state_dict: "epoch", "model_state", "optim_state", "scheduler_state", "num_classes", "bg_class", "d21_internal", "args", "best_epoch", "best_val_d21_f1". 
+[dgcnn] OK exportados=89 ignored_only_bg=6
+[dgcnn] predictions_dir=/home/htaucare/Tesis_Amaro/outputs/dgcnn/aug_aligned_check/exp05_cap08_aug2_aligned/inference/predictions
+
+==========================================================================================
+[MODEL] pointnettransformer
+ script_path=/home/htaucare/Tesis_Amaro/scripts_last_version/pointnettransformer_classic_final_v5_patch.py
+ out_dir=/home/htaucare/Tesis_Amaro/outputs/pointnettransformer/aug_aligned_check/exp13_cap08_aug2_aligned
+ ckpt=/home/htaucare/Tesis_Amaro/outputs/pointnettransformer/aug_aligned_check/exp13_cap08_aug2_aligned/best.pt
+ data_dir=/home/htaucare/Tesis_Amaro/data/Teeth_3ds/fixed_split/8192/random_upper_only_seed42_aug2_ALIGNED
+ C=15 normalize=True device=cpu
+==========================================================================================
+[pointnettransformer] clase usada: TransformerBlock
+[pointnettransformer] instantiate: OK kwargs={'d_model': 256, 'nhead': 8, 'dim_feedforward': 512, 'dropout': 0.05, 'activation': 'gelu', 'norm_first': True}
+[pointnettransformer] checkpoint load: strict=False | missing=12 unexpected=60 | strict_error=RuntimeError: Error(s) in loading state_dict for TransformerBlock:
+	Missing key(s) in state_dict: "layer.self_attn.in_proj_weight", "layer.self_attn.in_proj_bias", "layer.self_attn.out_proj.weight", "layer.self_attn.out_proj.bias", "layer.linear1.weight", "layer.linear1.bias", "layer.linear2.weight", "layer.linear2.bias", "layer.norm1.weight", "layer.norm1.bias", "layer.norm2.weight", "layer.norm2.bias". 
+	Unexpected key(s) in state_dict: "embed.net.0.weight", "embed.net.0.bias", "embed.net.3.weight", "embed.net.3.bias", "pos.net.0.weight", "pos.net.0.bias", "pos.net.3.weight", "pos.net.3.bias", "encoder.0.layer.self_attn.in_proj_weight", "encoder.0.layer.self_attn.in_proj_bias", "encoder.0.layer.self_attn.out_proj.weight", "encoder.0.layer.self_attn.out_proj.bias", "encoder.0.layer.linear1.weight", "encoder.0.layer.linear1.bias", "encoder.0.layer.linear2.weight", "encoder.0.layer.linear2.bias", "encoder.0.layer.norm1.weight", "encoder.0.layer.norm1.bias", "encoder.0.layer.norm2.weight", "encoder.0.layer.norm2.bias", "encoder.1.layer.self_attn.in_proj_weight", "encoder.1.layer.self_attn.in_proj_bias", "encoder.1.layer.self_attn.out_proj.weight", "encoder.1.layer.self_attn.out_proj.bias", "encoder.1.layer.linear1.weight", "encoder.1.layer.linear1.bias", "encoder.1.layer.linear2.weight", "encoder.1.layer.linear2.bias", "encoder.1.layer.norm1.weight", "encoder.1.layer.norm1.bias", "encoder.1.layer.norm2.weight", "encoder.1.layer.norm2.bias", "encoder.2.layer.self_attn.in_proj_weight", "encoder.2.layer.self_attn.in_proj_bias", "encoder.2.layer.self_attn.out_proj.weight", "encoder.2.layer.self_attn.out_proj.bias", "encoder.2.layer.linear1.weight", "encoder.2.layer.linear1.bias", "encoder.2.layer.linear2.weight", "encoder.2.layer.linear2.bias", "encoder.2.layer.norm1.weight", "encoder.2.layer.norm1.bias", "encoder.2.layer.norm2.weight", "encoder.2.layer.norm2.bias", "encoder.3.layer.self_attn.in_proj_weight", "encoder.3.layer.self_attn.in_proj_bias", "encoder.3.layer.self_attn.out_proj.weight", "encoder.3.layer.self_attn.out_proj.bias", "encoder.3.layer.linear1.weight", "encoder.3.layer.linear1.bias", "encoder.3.layer.linear2.weight", "encoder.3.layer.linear2.bias", "encoder.3.layer.norm1.weight", "encoder.3.layer.norm1.bias", "encoder.3.layer.norm2.weight", "encoder.3.layer.norm2.bias", "head.0.weight", "head.0.bias", "head.3.weight", "head.3.bias". 
+
+[ERROR] pointnettransformer: RuntimeError: Given normalized_shape=[256], expected input with shape [*, 256], but got input of size[1, 8192, 3]
+
+==========================================================================================
+FINAL: ok=3 errors=1
+summary=/home/htaucare/Tesis_Amaro/outputs/predictions_export_summary_all_models.json
+==========================================================================================

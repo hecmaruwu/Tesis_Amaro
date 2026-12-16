@@ -1,0 +1,74 @@
+==========================================================================================
+[INFO] vista_tesis_inferencia_ajustada_v4_visual_v17.py
+[INFO] base_dir: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED
+[INFO] out_root: /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW
+[INFO] selected_mesh_root: /home/htaucare/Tesis_Amaro/case_comparisons/metric_case_selection_ALIGNED_global_meshes/selected_global_meshes
+[INFO] cases: ['best_row092_VXRFUE19_upper', 'median_row047_EUCFQ9KW_upper', 'worst_row071_3EU06ZN9_upper']
+[INFO] models: ['pointnet', 'pointnetpp', 'dgcnn', 'pointnettransformer']
+[INFO] views: ['oclusal_paper', 'isometrica_ajustada', 'lateral_derecha_extra']
+[INFO] write_html: True
+[INFO] write_png: False
+==========================================================================================
+
+[CASE] best_row092_VXRFUE19_upper | ID=VXRFUE19 | Mejor caso
+   [MESH] /home/htaucare/Tesis_Amaro/data/Teeth_3ds/raw/data_part_2/upper/VXRFUE19/VXRFUE19_upper.obj
+   [MODEL] pointnet
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/best_row092_VXRFUE19_upper/pointnet/vista_tesis_best_pointnet_oclusal_paper.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/best_row092_VXRFUE19_upper/pointnet/vista_tesis_best_pointnet_isometrica_ajustada.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/best_row092_VXRFUE19_upper/pointnet/vista_tesis_best_pointnet_lateral_derecha_extra.html
+   [MODEL] pointnetpp
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/best_row092_VXRFUE19_upper/pointnetpp/vista_tesis_best_pointnetpp_oclusal_paper.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/best_row092_VXRFUE19_upper/pointnetpp/vista_tesis_best_pointnetpp_isometrica_ajustada.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/best_row092_VXRFUE19_upper/pointnetpp/vista_tesis_best_pointnetpp_lateral_derecha_extra.html
+   [MODEL] dgcnn
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/best_row092_VXRFUE19_upper/dgcnn/vista_tesis_best_dgcnn_oclusal_paper.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/best_row092_VXRFUE19_upper/dgcnn/vista_tesis_best_dgcnn_isometrica_ajustada.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/best_row092_VXRFUE19_upper/dgcnn/vista_tesis_best_dgcnn_lateral_derecha_extra.html
+   [MODEL] pointnettransformer
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/best_row092_VXRFUE19_upper/pointnettransformer/vista_tesis_best_pointnettransformer_oclusal_paper.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/best_row092_VXRFUE19_upper/pointnettransformer/vista_tesis_best_pointnettransformer_isometrica_ajustada.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/best_row092_VXRFUE19_upper/pointnettransformer/vista_tesis_best_pointnettransformer_lateral_derecha_extra.html
+
+[CASE] median_row047_EUCFQ9KW_upper | ID=EUCFQ9KW | Caso mediano
+   [MESH] /home/htaucare/Tesis_Amaro/data/Teeth_3ds/raw/data_part_1/upper/EUCFQ9KW/EUCFQ9KW_upper.obj
+   [MODEL] pointnet
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/median_row047_EUCFQ9KW_upper/pointnet/vista_tesis_median_pointnet_oclusal_paper.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/median_row047_EUCFQ9KW_upper/pointnet/vista_tesis_median_pointnet_isometrica_ajustada.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/median_row047_EUCFQ9KW_upper/pointnet/vista_tesis_median_pointnet_lateral_derecha_extra.html
+   [MODEL] pointnetpp
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/median_row047_EUCFQ9KW_upper/pointnetpp/vista_tesis_median_pointnetpp_oclusal_paper.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/median_row047_EUCFQ9KW_upper/pointnetpp/vista_tesis_median_pointnetpp_isometrica_ajustada.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/median_row047_EUCFQ9KW_upper/pointnetpp/vista_tesis_median_pointnetpp_lateral_derecha_extra.html
+   [MODEL] dgcnn
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/median_row047_EUCFQ9KW_upper/dgcnn/vista_tesis_median_dgcnn_oclusal_paper.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/median_row047_EUCFQ9KW_upper/dgcnn/vista_tesis_median_dgcnn_isometrica_ajustada.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/median_row047_EUCFQ9KW_upper/dgcnn/vista_tesis_median_dgcnn_lateral_derecha_extra.html
+   [MODEL] pointnettransformer
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/median_row047_EUCFQ9KW_upper/pointnettransformer/vista_tesis_median_pointnettransformer_oclusal_paper.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/median_row047_EUCFQ9KW_upper/pointnettransformer/vista_tesis_median_pointnettransformer_isometrica_ajustada.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/median_row047_EUCFQ9KW_upper/pointnettransformer/vista_tesis_median_pointnettransformer_lateral_derecha_extra.html
+
+[CASE] worst_row071_3EU06ZN9_upper | ID=3EU06ZN9 | Peor caso
+   [MESH] /home/htaucare/Tesis_Amaro/data/Teeth_3ds/raw/data_part_5/upper/3EU06ZN9/3EU06ZN9_upper.obj
+   [MODEL] pointnet
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/worst_row071_3EU06ZN9_upper/pointnet/vista_tesis_worst_pointnet_oclusal_paper.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/worst_row071_3EU06ZN9_upper/pointnet/vista_tesis_worst_pointnet_isometrica_ajustada.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/worst_row071_3EU06ZN9_upper/pointnet/vista_tesis_worst_pointnet_lateral_derecha_extra.html
+   [MODEL] pointnetpp
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/worst_row071_3EU06ZN9_upper/pointnetpp/vista_tesis_worst_pointnetpp_oclusal_paper.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/worst_row071_3EU06ZN9_upper/pointnetpp/vista_tesis_worst_pointnetpp_isometrica_ajustada.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/worst_row071_3EU06ZN9_upper/pointnetpp/vista_tesis_worst_pointnetpp_lateral_derecha_extra.html
+   [MODEL] dgcnn
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/worst_row071_3EU06ZN9_upper/dgcnn/vista_tesis_worst_dgcnn_oclusal_paper.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/worst_row071_3EU06ZN9_upper/dgcnn/vista_tesis_worst_dgcnn_isometrica_ajustada.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/worst_row071_3EU06ZN9_upper/dgcnn/vista_tesis_worst_dgcnn_lateral_derecha_extra.html
+   [MODEL] pointnettransformer
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/worst_row071_3EU06ZN9_upper/pointnettransformer/vista_tesis_worst_pointnettransformer_oclusal_paper.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/worst_row071_3EU06ZN9_upper/pointnettransformer/vista_tesis_worst_pointnettransformer_isometrica_ajustada.html
+      [OK HTML] /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/worst_row071_3EU06ZN9_upper/pointnettransformer/vista_tesis_worst_pointnettransformer_lateral_derecha_extra.html
+
+==========================================================================================
+[DONE] Visualizaciones generadas.
+[OK] Manifest: /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/manifest_vista_tesis_inferencia_ajustada_v2.csv
+[OK] Run meta: /home/htaucare/Tesis_Amaro/case_comparisons/VISTA_TESIS_V17_ALIGNED_REVIEW/run_meta_vista_tesis_inferencia_ajustada_v2.json
+==========================================================================================

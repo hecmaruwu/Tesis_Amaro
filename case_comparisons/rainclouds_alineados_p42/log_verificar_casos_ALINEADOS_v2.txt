@@ -1,0 +1,20 @@
+
+== best: row_i=92 paciente=VXRFUE19 (esperado VXRFUE19) | carpeta existe: True
+   PointNet             puntos=X_test[92] normalizado: True (dif max 7.0e-08) | etiquetas=Y_test[92]: True | d21_f1=1.000 (tabla 1.000, dif 0.0e+00)
+   PointNetPP           puntos=X_test[92] normalizado: True (dif max 7.0e-08) | etiquetas=Y_test[92]: True | d21_f1=0.987 (tabla 0.987, dif 0.0e+00)
+   DGCNN                puntos=X_test[92] normalizado: True (dif max 7.0e-08) | etiquetas=Y_test[92]: True | d21_f1=0.987 (tabla 0.987, dif 0.0e+00)
+   PointNetTransformer  puntos=X_test[92] normalizado: True (dif max 7.0e-08) | etiquetas=Y_test[92]: True | d21_f1=0.980 (tabla 0.980, dif 0.0e+00)
+
+== median: row_i=47 paciente=EUCFQ9KW (esperado EUCFQ9KW) | carpeta existe: True
+   PointNet             puntos=X_test[47] normalizado: True (dif max 9.1e-08) | etiquetas=Y_test[47]: True | d21_f1=0.984 (tabla 0.984, dif 0.0e+00)
+   PointNetPP           puntos=X_test[47] normalizado: True (dif max 9.1e-08) | etiquetas=Y_test[47]: True | d21_f1=0.965 (tabla 0.965, dif 0.0e+00)
+   DGCNN                puntos=X_test[47] normalizado: True (dif max 9.1e-08) | etiquetas=Y_test[47]: True | d21_f1=0.987 (tabla 0.987, dif 0.0e+00)
+   PointNetTransformer  puntos=X_test[47] normalizado: True (dif max 9.1e-08) | etiquetas=Y_test[47]: True | d21_f1=0.939 (tabla 0.939, dif 0.0e+00)
+
+== worst: row_i=71 paciente=3EU06ZN9 (esperado 3EU06ZN9) | carpeta existe: True
+   PointNet             puntos=X_test[71] normalizado: True (dif max 9.3e-08) | etiquetas=Y_test[71]: True | d21_f1=0.502 (tabla 0.502, dif 0.0e+00)
+   PointNetPP           puntos=X_test[71] normalizado: True (dif max 9.3e-08) | etiquetas=Y_test[71]: True | d21_f1=0.767 (tabla 0.767, dif 0.0e+00)
+   DGCNN                puntos=X_test[71] normalizado: True (dif max 9.3e-08) | etiquetas=Y_test[71]: True | d21_f1=0.437 (tabla 0.437, dif 0.0e+00)
+   PointNetTransformer  puntos=X_test[71] normalizado: True (dif max 9.3e-08) | etiquetas=Y_test[71]: True | d21_f1=0.744 (tabla 0.744, dif 0.0e+00)
+
+RESULTADO: TODO COHERENTE

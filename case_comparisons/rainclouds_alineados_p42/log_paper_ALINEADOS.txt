@@ -1,0 +1,266 @@
+nohup: ignoring input
+=== 16:19:57 | best_row092_VXRFUE19_upper | pointnet ===
+[INFO] case_dir: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/best_row092_VXRFUE19_upper
+[INFO] model: pointnet
+[INFO] align_mode: dental_pca_icp
+[INFO] mesh_top_q: 0.45
+[INFO] icp_iter: 45
+[INFO] icp_max_corr: 0.08
+[INFO] icp_trim_q: 0.85
+[INFO] icp_allow_scaling: False
+[INFO] icp_focus: foreground
+[INFO] point_size: 8.8
+[INFO] plotly_point_size: 4.2
+[INFO] mesh_alpha: 0.14
+[INFO] plotly_mesh_opacity: 0.12
+[INFO] show_classes: all
+[OK] PNG resumen: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/pointnet_paper_v17.png
+[OK] Paneles individuales: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/individual_pointnet
+[OK] HTML Plotly: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/pointnet_paper_v17.html
+[OK] Summary JSON: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/pointnet_paper_v17.summary.json
+
+Listo ✅
+[OK] best_row092_VXRFUE19_upper pointnet en 328 s
+=== 16:25:25 | best_row092_VXRFUE19_upper | pointnetpp ===
+[INFO] case_dir: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/best_row092_VXRFUE19_upper
+[INFO] model: pointnetpp
+[INFO] align_mode: dental_pca_icp
+[INFO] mesh_top_q: 0.45
+[INFO] icp_iter: 45
+[INFO] icp_max_corr: 0.08
+[INFO] icp_trim_q: 0.85
+[INFO] icp_allow_scaling: False
+[INFO] icp_focus: foreground
+[INFO] point_size: 8.8
+[INFO] plotly_point_size: 4.2
+[INFO] mesh_alpha: 0.14
+[INFO] plotly_mesh_opacity: 0.12
+[INFO] show_classes: all
+[OK] PNG resumen: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/pointnetpp_paper_v17.png
+[OK] Paneles individuales: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/individual_pointnetpp
+[OK] HTML Plotly: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/pointnetpp_paper_v17.html
+[OK] Summary JSON: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/pointnetpp_paper_v17.summary.json
+
+Listo ✅
+[OK] best_row092_VXRFUE19_upper pointnetpp en 327 s
+=== 16:30:52 | best_row092_VXRFUE19_upper | dgcnn ===
+[INFO] case_dir: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/best_row092_VXRFUE19_upper
+[INFO] model: dgcnn
+[INFO] align_mode: dental_pca_icp
+[INFO] mesh_top_q: 0.45
+[INFO] icp_iter: 45
+[INFO] icp_max_corr: 0.08
+[INFO] icp_trim_q: 0.85
+[INFO] icp_allow_scaling: False
+[INFO] icp_focus: foreground
+[INFO] point_size: 8.8
+[INFO] plotly_point_size: 4.2
+[INFO] mesh_alpha: 0.14
+[INFO] plotly_mesh_opacity: 0.12
+[INFO] show_classes: all
+[OK] PNG resumen: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/dgcnn_paper_v17.png
+[OK] Paneles individuales: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/individual_dgcnn
+[OK] HTML Plotly: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/dgcnn_paper_v17.html
+[OK] Summary JSON: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/dgcnn_paper_v17.summary.json
+
+Listo ✅
+[OK] best_row092_VXRFUE19_upper dgcnn en 340 s
+=== 16:36:32 | best_row092_VXRFUE19_upper | pointnettransformer ===
+[INFO] case_dir: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/best_row092_VXRFUE19_upper
+[INFO] model: pointnettransformer
+[INFO] align_mode: dental_pca_icp
+[INFO] mesh_top_q: 0.45
+[INFO] icp_iter: 45
+[INFO] icp_max_corr: 0.08
+[INFO] icp_trim_q: 0.85
+[INFO] icp_allow_scaling: False
+[INFO] icp_focus: foreground
+[INFO] point_size: 8.8
+[INFO] plotly_point_size: 4.2
+[INFO] mesh_alpha: 0.14
+[INFO] plotly_mesh_opacity: 0.12
+[INFO] show_classes: all
+[OK] PNG resumen: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/pointnettransformer_paper_v17.png
+[OK] Paneles individuales: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/individual_pointnettransformer
+[OK] HTML Plotly: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/pointnettransformer_paper_v17.html
+[OK] Summary JSON: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/best_row092_VXRFUE19_upper/pointnettransformer_paper_v17.summary.json
+
+Listo ✅
+[OK] best_row092_VXRFUE19_upper pointnettransformer en 330 s
+=== 16:42:02 | median_row047_EUCFQ9KW_upper | pointnet ===
+[INFO] case_dir: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/median_row047_EUCFQ9KW_upper
+[INFO] model: pointnet
+[INFO] align_mode: dental_pca_icp
+[INFO] mesh_top_q: 0.45
+[INFO] icp_iter: 45
+[INFO] icp_max_corr: 0.08
+[INFO] icp_trim_q: 0.85
+[INFO] icp_allow_scaling: False
+[INFO] icp_focus: foreground
+[INFO] point_size: 8.8
+[INFO] plotly_point_size: 4.2
+[INFO] mesh_alpha: 0.14
+[INFO] plotly_mesh_opacity: 0.12
+[INFO] show_classes: all
+[OK] PNG resumen: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/pointnet_paper_v17.png
+[OK] Paneles individuales: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/individual_pointnet
+[OK] HTML Plotly: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/pointnet_paper_v17.html
+[OK] Summary JSON: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/pointnet_paper_v17.summary.json
+
+Listo ✅
+[OK] median_row047_EUCFQ9KW_upper pointnet en 282 s
+=== 16:46:44 | median_row047_EUCFQ9KW_upper | pointnetpp ===
+[INFO] case_dir: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/median_row047_EUCFQ9KW_upper
+[INFO] model: pointnetpp
+[INFO] align_mode: dental_pca_icp
+[INFO] mesh_top_q: 0.45
+[INFO] icp_iter: 45
+[INFO] icp_max_corr: 0.08
+[INFO] icp_trim_q: 0.85
+[INFO] icp_allow_scaling: False
+[INFO] icp_focus: foreground
+[INFO] point_size: 8.8
+[INFO] plotly_point_size: 4.2
+[INFO] mesh_alpha: 0.14
+[INFO] plotly_mesh_opacity: 0.12
+[INFO] show_classes: all
+[OK] PNG resumen: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/pointnetpp_paper_v17.png
+[OK] Paneles individuales: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/individual_pointnetpp
+[OK] HTML Plotly: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/pointnetpp_paper_v17.html
+[OK] Summary JSON: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/pointnetpp_paper_v17.summary.json
+
+Listo ✅
+[OK] median_row047_EUCFQ9KW_upper pointnetpp en 277 s
+=== 16:51:21 | median_row047_EUCFQ9KW_upper | dgcnn ===
+[INFO] case_dir: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/median_row047_EUCFQ9KW_upper
+[INFO] model: dgcnn
+[INFO] align_mode: dental_pca_icp
+[INFO] mesh_top_q: 0.45
+[INFO] icp_iter: 45
+[INFO] icp_max_corr: 0.08
+[INFO] icp_trim_q: 0.85
+[INFO] icp_allow_scaling: False
+[INFO] icp_focus: foreground
+[INFO] point_size: 8.8
+[INFO] plotly_point_size: 4.2
+[INFO] mesh_alpha: 0.14
+[INFO] plotly_mesh_opacity: 0.12
+[INFO] show_classes: all
+[OK] PNG resumen: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/dgcnn_paper_v17.png
+[OK] Paneles individuales: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/individual_dgcnn
+[OK] HTML Plotly: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/dgcnn_paper_v17.html
+[OK] Summary JSON: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/dgcnn_paper_v17.summary.json
+
+Listo ✅
+[OK] median_row047_EUCFQ9KW_upper dgcnn en 279 s
+=== 16:56:00 | median_row047_EUCFQ9KW_upper | pointnettransformer ===
+[INFO] case_dir: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/median_row047_EUCFQ9KW_upper
+[INFO] model: pointnettransformer
+[INFO] align_mode: dental_pca_icp
+[INFO] mesh_top_q: 0.45
+[INFO] icp_iter: 45
+[INFO] icp_max_corr: 0.08
+[INFO] icp_trim_q: 0.85
+[INFO] icp_allow_scaling: False
+[INFO] icp_focus: foreground
+[INFO] point_size: 8.8
+[INFO] plotly_point_size: 4.2
+[INFO] mesh_alpha: 0.14
+[INFO] plotly_mesh_opacity: 0.12
+[INFO] show_classes: all
+[OK] PNG resumen: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/pointnettransformer_paper_v17.png
+[OK] Paneles individuales: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/individual_pointnettransformer
+[OK] HTML Plotly: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/pointnettransformer_paper_v17.html
+[OK] Summary JSON: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/median_row047_EUCFQ9KW_upper/pointnettransformer_paper_v17.summary.json
+
+Listo ✅
+[OK] median_row047_EUCFQ9KW_upper pointnettransformer en 274 s
+=== 17:00:34 | worst_row071_3EU06ZN9_upper | pointnet ===
+[INFO] case_dir: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/worst_row071_3EU06ZN9_upper
+[INFO] model: pointnet
+[INFO] align_mode: dental_pca_icp
+[INFO] mesh_top_q: 0.45
+[INFO] icp_iter: 45
+[INFO] icp_max_corr: 0.08
+[INFO] icp_trim_q: 0.85
+[INFO] icp_allow_scaling: False
+[INFO] icp_focus: foreground
+[INFO] point_size: 8.8
+[INFO] plotly_point_size: 4.2
+[INFO] mesh_alpha: 0.14
+[INFO] plotly_mesh_opacity: 0.12
+[INFO] show_classes: all
+[OK] PNG resumen: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/pointnet_paper_v17.png
+[OK] Paneles individuales: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/individual_pointnet
+[OK] HTML Plotly: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/pointnet_paper_v17.html
+[OK] Summary JSON: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/pointnet_paper_v17.summary.json
+
+Listo ✅
+[OK] worst_row071_3EU06ZN9_upper pointnet en 415 s
+=== 17:07:29 | worst_row071_3EU06ZN9_upper | pointnetpp ===
+[INFO] case_dir: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/worst_row071_3EU06ZN9_upper
+[INFO] model: pointnetpp
+[INFO] align_mode: dental_pca_icp
+[INFO] mesh_top_q: 0.45
+[INFO] icp_iter: 45
+[INFO] icp_max_corr: 0.08
+[INFO] icp_trim_q: 0.85
+[INFO] icp_allow_scaling: False
+[INFO] icp_focus: foreground
+[INFO] point_size: 8.8
+[INFO] plotly_point_size: 4.2
+[INFO] mesh_alpha: 0.14
+[INFO] plotly_mesh_opacity: 0.12
+[INFO] show_classes: all
+[OK] PNG resumen: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/pointnetpp_paper_v17.png
+[OK] Paneles individuales: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/individual_pointnetpp
+[OK] HTML Plotly: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/pointnetpp_paper_v17.html
+[OK] Summary JSON: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/pointnetpp_paper_v17.summary.json
+
+Listo ✅
+[OK] worst_row071_3EU06ZN9_upper pointnetpp en 405 s
+=== 17:14:14 | worst_row071_3EU06ZN9_upper | dgcnn ===
+[INFO] case_dir: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/worst_row071_3EU06ZN9_upper
+[INFO] model: dgcnn
+[INFO] align_mode: dental_pca_icp
+[INFO] mesh_top_q: 0.45
+[INFO] icp_iter: 45
+[INFO] icp_max_corr: 0.08
+[INFO] icp_trim_q: 0.85
+[INFO] icp_allow_scaling: False
+[INFO] icp_focus: foreground
+[INFO] point_size: 8.8
+[INFO] plotly_point_size: 4.2
+[INFO] mesh_alpha: 0.14
+[INFO] plotly_mesh_opacity: 0.12
+[INFO] show_classes: all
+[OK] PNG resumen: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/dgcnn_paper_v17.png
+[OK] Paneles individuales: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/individual_dgcnn
+[OK] HTML Plotly: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/dgcnn_paper_v17.html
+[OK] Summary JSON: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/dgcnn_paper_v17.summary.json
+
+Listo ✅
+[OK] worst_row071_3EU06ZN9_upper dgcnn en 415 s
+=== 17:21:09 | worst_row071_3EU06ZN9_upper | pointnettransformer ===
+[INFO] case_dir: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/worst_row071_3EU06ZN9_upper
+[INFO] model: pointnettransformer
+[INFO] align_mode: dental_pca_icp
+[INFO] mesh_top_q: 0.45
+[INFO] icp_iter: 45
+[INFO] icp_max_corr: 0.08
+[INFO] icp_trim_q: 0.85
+[INFO] icp_allow_scaling: False
+[INFO] icp_focus: foreground
+[INFO] point_size: 8.8
+[INFO] plotly_point_size: 4.2
+[INFO] mesh_alpha: 0.14
+[INFO] plotly_mesh_opacity: 0.12
+[INFO] show_classes: all
+[OK] PNG resumen: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/pointnettransformer_paper_v17.png
+[OK] Paneles individuales: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/individual_pointnettransformer
+[OK] HTML Plotly: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/pointnettransformer_paper_v17.html
+[OK] Summary JSON: /home/htaucare/Tesis_Amaro/case_comparisons/PAPER_V17_ALIGNED/worst_row071_3EU06ZN9_upper/pointnettransformer_paper_v17.summary.json
+
+Listo ✅
+[OK] worst_row071_3EU06ZN9_upper pointnettransformer en 410 s
+=== TERMINADO 17:27:59 ===

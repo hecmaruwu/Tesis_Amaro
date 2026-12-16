@@ -1,0 +1,308 @@
+{
+  "script": "plot_selected_qualitative_meshes_v5_clean_titles.py",
+  "intermediate": "median",
+  "views": [
+    "isometrica",
+    "frontal",
+    "lateral_derecha",
+    "oclusal_superior"
+  ],
+  "view_display_names": {
+    "isometrica": "isométrica",
+    "frontal": "frontal",
+    "lateral_derecha": "lateral derecha",
+    "oclusal_superior": "oclusal superior"
+  },
+  "out_dir": "/home/htaucare/Tesis_Amaro/case_comparisons/qualitative_plotly_mesh_views_v5_ALINEADOS",
+  "color_mode": "status",
+  "zoom": 1.0,
+  "zoom_by_view": {},
+  "base_ranges": {
+    "x": [
+      -41.45004474,
+      45.33359465
+    ],
+    "y": [
+      -35.49074451,
+      42.51539672
+    ],
+    "z": [
+      -125.48374924,
+      -77.73214714
+    ]
+  },
+  "write_html": true,
+  "width": 1400,
+  "height": 2300,
+  "sync_cameras": false,
+  "ascii_titles": false,
+  "hide_main_title": false,
+  "hide_subplot_titles": false,
+  "cases": [
+    {
+      "label": "Mejor caso",
+      "path": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/raw/data_part_2/upper/VXRFUE19/VXRFUE19_upper.obj",
+      "stem": "VXRFUE19_upper"
+    },
+    {
+      "label": "Caso intermedio (mediana)",
+      "path": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/raw/data_part_1/upper/EUCFQ9KW/EUCFQ9KW_upper.obj",
+      "stem": "EUCFQ9KW_upper"
+    },
+    {
+      "label": "Peor caso",
+      "path": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/raw/data_part_5/upper/3EU06ZN9/3EU06ZN9_upper.obj",
+      "stem": "3EU06ZN9_upper"
+    }
+  ],
+  "cameras_used": {
+    "isometrica": {
+      "scene": {
+        "up": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "eye": {
+          "x": 0.790344773730721,
+          "y": 0.790344773730721,
+          "z": 0.54336203196897
+        },
+        "projection": {
+          "type": "perspective"
+        }
+      },
+      "scene2": {
+        "up": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "eye": {
+          "x": 0.790344773730721,
+          "y": 0.790344773730721,
+          "z": 0.54336203196897
+        },
+        "projection": {
+          "type": "perspective"
+        }
+      },
+      "scene3": {
+        "up": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "eye": {
+          "x": 0.790344773730721,
+          "y": 0.790344773730721,
+          "z": 0.54336203196897
+        },
+        "projection": {
+          "type": "perspective"
+        }
+      }
+    },
+    "frontal": {
+      "scene": {
+        "up": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "center": {
+          "x": 0.009610785552464467,
+          "y": -0.010284915074534523,
+          "z": 0.1508454210913731
+        },
+        "eye": {
+          "x": 0.009610785552464534,
+          "y": 1.833944900934298,
+          "z": 0.2254520048546252
+        },
+        "projection": {
+          "type": "perspective"
+        }
+      },
+      "scene2": {
+        "up": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "center": {
+          "x": 0.009610785552464467,
+          "y": -0.010284915074534523,
+          "z": 0.1508454210913731
+        },
+        "eye": {
+          "x": 0.009610785552464534,
+          "y": 1.833944900934298,
+          "z": 0.2254520048546252
+        },
+        "projection": {
+          "type": "perspective"
+        }
+      },
+      "scene3": {
+        "up": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "center": {
+          "x": 0.009610785552464467,
+          "y": -0.010284915074534523,
+          "z": 0.1508454210913731
+        },
+        "eye": {
+          "x": 0.009610785552464534,
+          "y": 1.833944900934298,
+          "z": 0.2254520048546252
+        },
+        "projection": {
+          "type": "perspective"
+        }
+      }
+    },
+    "lateral_derecha": {
+      "scene": {
+        "up": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "eye": {
+          "x": 1.0947373729242973,
+          "y": 5.462293827280975e-17,
+          "z": 0.07464118451756574
+        },
+        "projection": {
+          "type": "perspective"
+        }
+      },
+      "scene2": {
+        "up": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "eye": {
+          "x": 1.0947373729242973,
+          "y": 5.462293827280975e-17,
+          "z": 0.07464118451756574
+        },
+        "projection": {
+          "type": "perspective"
+        }
+      },
+      "scene3": {
+        "up": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "eye": {
+          "x": 1.0947373729242973,
+          "y": 5.462293827280975e-17,
+          "z": 0.07464118451756574
+        },
+        "projection": {
+          "type": "perspective"
+        }
+      }
+    },
+    "oclusal_superior": {
+      "scene": {
+        "up": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "eye": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.1660883697387594
+        },
+        "projection": {
+          "type": "perspective"
+        }
+      },
+      "scene2": {
+        "up": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "eye": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.3352015910395147
+        },
+        "projection": {
+          "type": "perspective"
+        }
+      },
+      "scene3": {
+        "up": {
+          "x": 0,
+          "y": 1,
+          "z": 0
+        },
+        "center": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "eye": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.7262774418516171
+        },
+        "projection": {
+          "type": "perspective"
+        }
+      }
+    }
+  }
+}

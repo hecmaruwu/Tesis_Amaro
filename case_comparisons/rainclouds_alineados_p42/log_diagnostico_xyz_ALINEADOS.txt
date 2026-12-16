@@ -1,0 +1,40 @@
+X_test corregido: (95, 8192, 3) float64 | X_test antiguo: (95, 8192, 3)
+
+== best: fila 92 paciente VXRFUE19
+  pointnet             crudo: dtype=float32 forma=(8192, 3) | tras load_npy: dtype=float32 forma=(8192, 3)
+  pointnetpp           crudo: dtype=float32 forma=(8192, 3) | tras load_npy: dtype=float32 forma=(8192, 3)
+  dgcnn                crudo: dtype=float32 forma=(8192, 3) | tras load_npy: dtype=float32 forma=(8192, 3)
+  pointnettransformer  crudo: dtype=float32 forma=(8192, 3) | tras load_npy: dtype=float32 forma=(8192, 3)
+  los 4 modelos guardaron los mismos puntos entre sí: True
+  corregido X_test[92] min por eje: [-0.8876 -0.8067 -0.4738]  max: [0.8482 0.5981 0.3818]
+  guardado (pointnet)    min por eje: [-0.8919 -0.8089 -0.4931]  max: [0.8532 0.6034 0.3671]
+  vs corregido[92]: dif max=1.92e-02  dif media=7.12e-03
+  fila más parecida del corregido: 92 (esperada 92)
+  centroide diente 21: guardado=[-0.0529 -0.583   0.2993]  corregido=[-0.0531 -0.5821  0.3144]
+  vs antiguo[92]:   dif max=1.71e+00  dif media=4.13e-01
+
+== median: fila 47 paciente EUCFQ9KW
+  pointnet             crudo: dtype=float32 forma=(8192, 3) | tras load_npy: dtype=float32 forma=(8192, 3)
+  pointnetpp           crudo: dtype=float32 forma=(8192, 3) | tras load_npy: dtype=float32 forma=(8192, 3)
+  dgcnn                crudo: dtype=float32 forma=(8192, 3) | tras load_npy: dtype=float32 forma=(8192, 3)
+  pointnettransformer  crudo: dtype=float32 forma=(8192, 3) | tras load_npy: dtype=float32 forma=(8192, 3)
+  los 4 modelos guardaron los mismos puntos entre sí: True
+  corregido X_test[47] min por eje: [-0.8835 -0.8111 -0.5142]  max: [0.8464 0.5773 0.4083]
+  guardado (pointnet)    min por eje: [-0.86   -0.7904 -0.5247]  max: [0.8406 0.5744 0.3821]
+  vs corregido[47]: dif max=2.62e-02  dif media=1.23e-02
+  fila más parecida del corregido: 47 (esperada 47)
+  centroide diente 21: guardado=[-0.0513 -0.5144  0.3001]  corregido=[-0.0609 -0.5303  0.3249]
+  vs antiguo[47]:   dif max=1.69e+00  dif media=4.21e-01
+
+== worst: fila 71 paciente 3EU06ZN9
+  pointnet             crudo: dtype=float32 forma=(8192, 3) | tras load_npy: dtype=float32 forma=(8192, 3)
+  pointnetpp           crudo: dtype=float32 forma=(8192, 3) | tras load_npy: dtype=float32 forma=(8192, 3)
+  dgcnn                crudo: dtype=float32 forma=(8192, 3) | tras load_npy: dtype=float32 forma=(8192, 3)
+  pointnettransformer  crudo: dtype=float32 forma=(8192, 3) | tras load_npy: dtype=float32 forma=(8192, 3)
+  los 4 modelos guardaron los mismos puntos entre sí: True
+  corregido X_test[71] min por eje: [-0.6394 -0.5759 -0.3239]  max: [0.7882 0.7942 0.2245]
+  guardado (pointnet)    min por eje: [-0.6697 -0.6138 -0.3058]  max: [0.7948 0.7918 0.2567]
+  vs corregido[71]: dif max=3.78e-02  dif media=2.08e-02
+  fila más parecida del corregido: 71 (esperada 71)
+  centroide diente 21: guardado=[-0.3088 -0.4783  0.175 ]  corregido=[-0.2877 -0.4439  0.1448]
+  vs antiguo[71]:   dif max=1.45e+00  dif media=3.36e-01

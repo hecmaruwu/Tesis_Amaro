@@ -1,0 +1,25 @@
+[OK] best | pointnet | row=92 | VXRFUE19
+[OK] best | pointnetpp | row=92 | VXRFUE19
+[OK] best | dgcnn | row=92 | VXRFUE19
+[OK] best | pointnettransformer | row=92 | VXRFUE19
+[OK] raw mesh: /home/htaucare/Tesis_Amaro/data/Teeth_3ds/raw/data_part_2/upper/VXRFUE19/VXRFUE19_upper.obj
+[DONE] case_dir construido: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/best_row092_VXRFUE19_upper
+[OK] median | pointnet | row=47 | EUCFQ9KW
+[OK] median | pointnetpp | row=47 | EUCFQ9KW
+[OK] median | dgcnn | row=47 | EUCFQ9KW
+[OK] median | pointnettransformer | row=47 | EUCFQ9KW
+[OK] raw mesh: /home/htaucare/Tesis_Amaro/data/Teeth_3ds/raw/data_part_1/upper/EUCFQ9KW/EUCFQ9KW_upper.obj
+[DONE] case_dir construido: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/median_row047_EUCFQ9KW_upper
+[OK] worst | pointnet | row=71 | 3EU06ZN9
+[OK] worst | pointnetpp | row=71 | 3EU06ZN9
+[OK] worst | dgcnn | row=71 | 3EU06ZN9
+[OK] worst | pointnettransformer | row=71 | 3EU06ZN9
+[OK] raw mesh: /home/htaucare/Tesis_Amaro/data/Teeth_3ds/raw/data_part_5/upper/3EU06ZN9/3EU06ZN9_upper.obj
+[DONE] case_dir construido: /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/worst_row071_3EU06ZN9_upper
+
+==============================
+[DONE] Case dirs construidos:
+   /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/best_row092_VXRFUE19_upper
+   /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/median_row047_EUCFQ9KW_upper
+   /home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17_ALIGNED/worst_row071_3EU06ZN9_upper
+==============================

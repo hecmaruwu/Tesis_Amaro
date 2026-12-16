@@ -1,0 +1,15 @@
+{
+  "selection_type": "worst",
+  "row_i": 71,
+  "sample_name": "",
+  "jaw": "",
+  "source_path": "",
+  "score_composite": 0.5210455357889754,
+  "d21_f1": 0.612539994980584,
+  "d21_iou": 0.45729113790515297,
+  "f1_macro": 0.47775205256154674,
+  "iou_macro": 0.38135010063318653,
+  "models_available": "PointNet,PointNetPP,DGCNN,PointNetTransformer",
+  "n_candidates_found": 0,
+  "copied_files": []
+}

@@ -1,0 +1,125 @@
+[LOAD] PointNet: /home/htaucare/Tesis_Amaro/outputs/pointnet_classic/aug_aligned_check/exp03_cap08_aug2_aligned/inference
+[LOAD] PointNetPP: /home/htaucare/Tesis_Amaro/outputs/pointnetpp/aug_aligned_check/exp04_cap08_aug2_aligned/inference
+[LOAD] DGCNN: /home/htaucare/Tesis_Amaro/outputs/dgcnn/aug_aligned_check/exp05_cap08_aug2_aligned/inference
+[LOAD] PointNetTransformer: /home/htaucare/Tesis_Amaro/outputs/pointnettransformer/aug_aligned_check/exp13_cap08_aug2_aligned/inference
+[PLOT] Generando gráficos para métrica: f1_macro
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:427: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+[PLOT] Generando gráficos para métrica: iou_macro
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:427: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+[PLOT] Generando gráficos para métrica: d21_f1
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:427: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+[PLOT] Generando gráficos para métrica: d21_iou
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:427: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+[PLOT] Generando gráficos para métrica: acc_no_bg
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:427: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+/home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/select_cases_metric_distribution_ALINEADOS.py:623: MatplotlibDeprecationWarning: The 'labels' parameter of boxplot() has been renamed 'tick_labels' since Matplotlib 3.9; support for the old name will be dropped in 3.11.
+  plt.boxplot(data, labels=labels, showmeans=True)
+
+[DONE] Selección terminada.
+[OUT] case_comparisons/rainclouds_alineados_p42/metric_case_selection_ALINEADOS_d21_f1
+[CSV] case_comparisons/rainclouds_alineados_p42/metric_case_selection_ALINEADOS_d21_f1/selected_cases_by_model.csv
+[CSV] case_comparisons/rainclouds_alineados_p42/metric_case_selection_ALINEADOS_d21_f1/selected_cases_global.csv
+[PLOTS] case_comparisons/rainclouds_alineados_p42/metric_case_selection_ALINEADOS_d21_f1/plots

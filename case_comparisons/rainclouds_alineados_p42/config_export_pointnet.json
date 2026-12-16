@@ -1,0 +1,16 @@
+{
+  "models": [
+    {
+      "name": "pointnet",
+      "model_type": "pointnet",
+      "script_path": "/home/htaucare/Tesis_Amaro/scripts_last_version/pointnet_classic_final_v8_patch.py",
+      "out_dir": "/home/htaucare/Tesis_Amaro/outputs/pointnet_classic/aug_aligned_check/exp03_cap08_aug2_aligned",
+      "data_dir": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/fixed_split/8192/random_upper_only_seed42_aug2_ALIGNED",
+      "index_csv": "",
+      "class_name": "PointNetSeg",
+      "extra_kwargs": {
+        "dropout": 0.5
+      }
+    }
+  ]
+}

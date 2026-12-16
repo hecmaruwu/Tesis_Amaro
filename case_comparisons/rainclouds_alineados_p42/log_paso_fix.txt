@@ -1,0 +1,38 @@
+== 1) archivos en inference/ anteriores a hoy 13:40 (esperado: 0 en cada uno)
+0  pointnet_classic/aug_aligned_check/exp03_cap08_aug2_aligned
+0  pointnetpp/aug_aligned_check/exp04_cap08_aug2_aligned
+0  dgcnn/aug_aligned_check/exp05_cap08_aug2_aligned
+0  pointnettransformer/aug_aligned_check/exp13_cap08_aug2_aligned
+== 2) aparto (mv, no borro) las exportaciones invalidas de DGCNN y PN-Transformer
+== 3) copia corregida del exportador + config (PN-T con su clase correcta)
+ok
+== 4) exportar DGCNN y PN-Transformer (CPU, nice, cores 1-8)
+[MODEL] dgcnn
+[dgcnn] clase usada: DGCNN_Seg
+[dgcnn] checkpoint load: strict=True
+[MODEL] pointnettransformer
+[pointnettransformer] clase usada: PointNetTransformerSegFast
+[pointnettransformer] checkpoint load: strict=True
+FINAL: ok=2 errors=0
+casos exportados pointnet_classic/aug_aligned_check/exp03_cap08_aug2_aligned: 89
+casos exportados pointnetpp/aug_aligned_check/exp04_cap08_aug2_aligned: 89
+casos exportados dgcnn/aug_aligned_check/exp05_cap08_aug2_aligned: 89
+casos exportados pointnettransformer/aug_aligned_check/exp13_cap08_aug2_aligned: 89
+== 5) rainclouds (puede tardar unos minutos)
+[CSV] case_comparisons/rainclouds_alineados_p42/metric_case_selection_ALINEADOS_d21_f1/selected_cases_by_model.csv
+[CSV] case_comparisons/rainclouds_alineados_p42/metric_case_selection_ALINEADOS_d21_f1/selected_cases_global.csv
+[PLOTS] case_comparisons/rainclouds_alineados_p42/metric_case_selection_ALINEADOS_d21_f1/plots
+== 6) verificacion contra Tabla 6.4 (fila Con aug., particion 42)
+PointNet             n=89 f1_macro=0.915(tab 0.915) iou_macro=0.880(tab 0.880) d21_f1=0.954(tab 0.954) d21_iou=0.918(tab 0.918) -> OK
+PointNetPP           n=89 f1_macro=0.930(tab 0.931) iou_macro=0.903(tab 0.905) d21_f1=0.964(tab 0.966) d21_iou=0.932(tab 0.934) -> OK
+DGCNN                n=89 f1_macro=0.932(tab 0.932) iou_macro=0.911(tab 0.911) d21_f1=0.963(tab 0.963) d21_iou=0.938(tab 0.937) -> OK
+PointNetTransformer  n=89 f1_macro=0.893(tab 0.894) iou_macro=0.843(tab 0.844) d21_f1=0.931(tab 0.934) d21_iou=0.876(tab 0.882) -> REVISAR
+== 7) copia de las 4 imagenes
+total 700
+drwxr-xr-x 2 htaucare users   4096 dic 15 13:57 .
+drwxr-xr-x 3 htaucare users   4096 dic 15 13:56 ..
+-rw-r--r-- 1 htaucare users 163399 dic 15 13:57 raincloud_transform_raw_d21_f1.png
+-rw-r--r-- 1 htaucare users 179932 dic 15 13:57 raincloud_transform_raw_d21_iou.png
+-rw-r--r-- 1 htaucare users 174814 dic 15 13:57 raincloud_transform_raw_f1_macro.png
+-rw-r--r-- 1 htaucare users 186461 dic 15 13:57 raincloud_transform_raw_iou_macro.png
+IMAGENES EN: /home/htaucare/Tesis_Amaro/case_comparisons/rainclouds_alineados_p42/PARA_TESIS

@@ -1,0 +1,15 @@
+{
+  "selection_type": "best",
+  "row_i": 87,
+  "sample_name": "",
+  "jaw": "",
+  "source_path": "",
+  "score_composite": 0.9446657419930076,
+  "d21_f1": 0.9948275861731164,
+  "d21_iou": 0.9898648647979821,
+  "f1_macro": 0.9039089808066467,
+  "iou_macro": 0.8850988148191509,
+  "models_available": "PointNet,PointNetPP,DGCNN,PointNetTransformer",
+  "n_candidates_found": 0,
+  "copied_files": []
+}

@@ -1,0 +1,65 @@
+{
+  "creado": "2026-12-14 15:33:43",
+  "origen_predicciones": "/home/htaucare/Tesis_Amaro/outputs/inference_sin_cap/fps5_preds",
+  "origen_xyz": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/fixed_split/8192/fps_multiseed_splitseed42_subseed42_aug2_v1/X_test.npz",
+  "casos_originales": "/home/htaucare/Tesis_Amaro/case_comparisons/QUALI_CASES_V17",
+  "casos": {
+    "best_row091_01MAVT6A_upper": {
+      "short": "best",
+      "best": 91,
+      "s": 0.9911404814663025,
+      "t": [
+        -0.0017891997749008442,
+        0.008886852121123686,
+        -0.019464563078588612
+      ],
+      "margin": 1.4476005685055033,
+      "agree_all": 0.9735107421875,
+      "agree_teeth": 0.9383394383394383,
+      "row_old": 91,
+      "variant": [
+        "xyz_labels",
+        "gt_labels",
+        "pred_labels"
+      ]
+    },
+    "median_row089_015RHV4X_upper": {
+      "short": "median",
+      "best": 89,
+      "s": 1.0000160021884654,
+      "t": [
+        0.00045750362211374566,
+        0.0011999240594205351,
+        -0.005578981830338826
+      ],
+      "margin": 1.6276645871760462,
+      "agree_all": 0.975830078125,
+      "agree_teeth": 0.9481074481074481,
+      "row_old": 89,
+      "variant": [
+        "xyz_labels",
+        "gt_labels",
+        "pred_labels"
+      ]
+    },
+    "worst_row071_3EU06ZN9_upper": {
+      "short": "worst",
+      "best": 71,
+      "s": 1.05007757836096,
+      "t": [
+        -0.01794200816339197,
+        -0.030590411484317966,
+        0.029296026621247858
+      ],
+      "margin": 3.298794794369283,
+      "agree_all": 0.9678955078125,
+      "agree_teeth": 0.8998778998778999,
+      "row_old": 71,
+      "variant": [
+        "xyz_labels",
+        "gt_labels",
+        "pred_labels"
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "models": [
+    {
+      "name": "pointnet",
+      "model_type": "pointnet",
+      "script_path": "/home/htaucare/Tesis_Amaro/scripts_last_version/pointnet_classic_final_v8_patch.py",
+      "out_dir": "/home/htaucare/Tesis_Amaro/outputs/pointnet_classic/aug_aligned_check/exp03_cap08_aug2_aligned",
+      "data_dir": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/fixed_split/8192/random_upper_only_seed42_aug2_ALIGNED",
+      "index_csv": "",
+      "class_name": "PointNetSeg",
+      "extra_kwargs": {
+        "dropout": 0.5
+      }
+    },
+    {
+      "name": "pointnetpp",
+      "model_type": "pointnetpp",
+      "script_path": "/home/htaucare/Tesis_Amaro/scripts_last_version/pointnetpp_classic_final_v1_patch.py",
+      "out_dir": "/home/htaucare/Tesis_Amaro/outputs/pointnetpp/aug_aligned_check/exp04_cap08_aug2_aligned",
+      "data_dir": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/fixed_split/8192/random_upper_only_seed42_aug2_ALIGNED",
+      "index_csv": "",
+      "class_name": "",
+      "extra_kwargs": {
+        "dropout": 0.5,
+        "sa1_npoint": 1024,
+        "sa1_radius": 0.1,
+        "sa1_nsample": 32,
+        "sa2_npoint": 256,
+        "sa2_radius": 0.2,
+        "sa2_nsample": 32,
+        "sa3_npoint": 64,
+        "sa3_radius": 0.4,
+        "sa3_nsample": 32
+      }
+    },
+    {
+      "name": "dgcnn",
+      "model_type": "dgcnn",
+      "script_path": "/home/htaucare/Tesis_Amaro/scripts_last_version/train_dgcnn_classic_only_fixed_v9_patch.py",
+      "out_dir": "/home/htaucare/Tesis_Amaro/outputs/dgcnn/aug_aligned_check/exp05_cap08_aug2_aligned",
+      "data_dir": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/fixed_split/8192/random_upper_only_seed42_aug2_ALIGNED",
+      "index_csv": "",
+      "class_name": "",
+      "extra_kwargs": {
+        "dropout": 0.5,
+        "k": 20,
+        "emb_dims": 768,
+        "knn_chunk_size": 1024
+      }
+    },
+    {
+      "name": "pointnettransformer",
+      "model_type": "transformer",
+      "script_path": "/home/htaucare/Tesis_Amaro/scripts_last_version/pointnettransformer_classic_final_v5_patch.py",
+      "out_dir": "/home/htaucare/Tesis_Amaro/outputs/pointnettransformer/aug_aligned_check/exp13_cap08_aug2_aligned",
+      "data_dir": "/home/htaucare/Tesis_Amaro/data/Teeth_3ds/fixed_split/8192/random_upper_only_seed42_aug2_ALIGNED",
+      "index_csv": "",
+      "class_name": "",
+      "extra_kwargs": {
+        "d_model": 256,
+        "embed_hidden": 128,
+        "depth": 4,
+        "nhead": 8,
+        "dim_feedforward": 512,
+        "dropout": 0.05,
+        "head_hidden": 256,
+        "head_dropout": 0.05,
+        "use_pos_mlp": true,
+        "pos_hidden": 128,
+        "norm_first": true,
+        "activation": "gelu",
+        "token_subsample": 2048,
+        "prop_k": 3,
+        "prop_chunk": 2048
+      }
+    }
+  ]
+}

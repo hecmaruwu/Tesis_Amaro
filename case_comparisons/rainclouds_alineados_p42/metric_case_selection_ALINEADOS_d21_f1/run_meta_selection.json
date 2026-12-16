@@ -1,0 +1,15 @@
+{
+  "rank_metric": "d21_f1",
+  "num_classes": 15,
+  "bg": 0,
+  "d21": 8,
+  "n_total_rows": 356,
+  "n_models": 4,
+  "models": {
+    "PointNet": "/home/htaucare/Tesis_Amaro/outputs/pointnet_classic/aug_aligned_check/exp03_cap08_aug2_aligned/inference",
+    "PointNetPP": "/home/htaucare/Tesis_Amaro/outputs/pointnetpp/aug_aligned_check/exp04_cap08_aug2_aligned/inference",
+    "DGCNN": "/home/htaucare/Tesis_Amaro/outputs/dgcnn/aug_aligned_check/exp05_cap08_aug2_aligned/inference",
+    "PointNetTransformer": "/home/htaucare/Tesis_Amaro/outputs/pointnettransformer/aug_aligned_check/exp13_cap08_aug2_aligned/inference"
+  },
+  "description": "Se seleccionan mejor, peor, más cercano al promedio y más cercano a la mediana por modelo y también globalmente promediando los modelos por row_i. Las distribuciones z-score usan transformación lineal z=(x-media)/sd para comparar formas."
+}
